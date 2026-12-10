@@ -1,0 +1,98 @@
+{
+  "engine": "Unity",
+  "hardGates": [
+    {
+      "id": "G00",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G01",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G02",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G03",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G04",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G05",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G06",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G07",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G08",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G09",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G10",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G11",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G12",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    },
+    {
+      "id": "G13",
+      "status": "NOT_RUN",
+      "evidenceIds": [],
+      "reason": ""
+    }
+  ],
+  "performanceBudgets": {
+    "targetFps": null,
+    "p95FrameMs": null,
+    "p99FrameMs": null,
+    "peakMemoryMb": null,
+    "loadSeconds": null
+  },
+  "allowedDefects": [],
+  "humanExperienceRequiredForFullRelease": true
+}

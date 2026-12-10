@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "genreIds": [],
+  "dimension": null,
+  "world": null,
+  "camera": null,
+  "playerModel": null,
+  "visualStyle": null,
+  "platformIds": [],
+  "scale": null,
+  "session": null,
+  "content": null,
+  "delivery": null,
+  "mechanicIds": [],
+  "projectLocalMechanics": [],
+  "requiredAssetRecipeIds": [],
+  "algorithmDecisionIds": [],
+  "conflicts": [],
+  "assumptions": [],
+  "status": "NOT_RUN"
+}

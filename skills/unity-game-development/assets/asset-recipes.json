@@ -1,0 +1,587 @@
+{
+  "version": "2.0.0-alpha.2",
+  "count": 83,
+  "records": [
+    {
+      "id": "AST-001",
+      "family": "Characters",
+      "name": "Humanoid player",
+      "production": "Concept and turnaround; Meshy 3D; retopology; humanoid rig; skin; animations; prefab",
+      "acceptance": "Multi-angle silhouette, bone mapping, deformation, foot and hand contacts, real controller test"
+    },
+    {
+      "id": "AST-002",
+      "family": "Characters",
+      "name": "Humanoid NPC",
+      "production": "Reuse approved modular rig or Meshy variants; attach clothing; shared animation set",
+      "acceptance": "Variation consistency, skin clipping, navigation and animation transitions"
+    },
+    {
+      "id": "AST-003",
+      "family": "Characters",
+      "name": "Creature / quadruped",
+      "production": "Meshy model; generic rig; author limb contact and locomotion; collider layout",
+      "acceptance": "Anatomical continuity, foot contacts, turn/idle, slope and collision tests"
+    },
+    {
+      "id": "AST-004",
+      "family": "Characters",
+      "name": "Robot / mechanical",
+      "production": "Meshy model or modular parts; separate articulated joints; hierarchy and pivots",
+      "acceptance": "Joint limits, no clipping through body, attachment transforms, interaction"
+    },
+    {
+      "id": "AST-005",
+      "family": "Characters",
+      "name": "Portrait and dialogue",
+      "production": "OpenAI/Meshy images from licensed reference; expressions; standardized crop",
+      "acceptance": "Identity consistency, readable expression, alpha and UI fit"
+    },
+    {
+      "id": "AST-006",
+      "family": "Characters",
+      "name": "2D character",
+      "production": "Generate consistent sprites; align frame grid; cleanup alpha; animation clips",
+      "acceptance": "Foot/pivot stability, frame readability, no unintended blur, runtime animation"
+    },
+    {
+      "id": "AST-007",
+      "family": "Vehicles",
+      "name": "Road car",
+      "production": "Meshy concept-to-model; separate wheels and body; pivot, suspension, collision and material pass",
+      "acceptance": "Wheel alignment and radius, chassis scale, suspension travel, steering and real driving"
+    },
+    {
+      "id": "AST-008",
+      "family": "Vehicles",
+      "name": "Motorcycle",
+      "production": "Meshy model; split wheels, fork and frame; rider anchors; rig",
+      "acceptance": "Lean angles, wheel contacts, rider hand/foot anchors, physics stability"
+    },
+    {
+      "id": "AST-009",
+      "family": "Vehicles",
+      "name": "Aircraft",
+      "production": "Meshy model; split control surfaces; cockpit and hardpoints; UV/material",
+      "acceptance": "Control surface axes, scale, lift model separately validated, camera and animation"
+    },
+    {
+      "id": "AST-010",
+      "family": "Vehicles",
+      "name": "Ship",
+      "production": "Meshy hull and deck parts; buoyancy proxy; rig and attachments",
+      "acceptance": "Waterline, collider, buoyancy sample positions, docking"
+    },
+    {
+      "id": "AST-011",
+      "family": "Vehicles",
+      "name": "Train",
+      "production": "Meshy body and cars; couplers, bogies, rail alignment",
+      "acceptance": "Coupler offsets, track clearance, doors, train path"
+    },
+    {
+      "id": "AST-012",
+      "family": "Environment",
+      "name": "Modular building kit",
+      "production": "Define grid, socket conventions and dimensions; Meshy individual modules; collision and LOD",
+      "acceptance": "Snap gaps, sockets, door dimensions, player and NPC reachability"
+    },
+    {
+      "id": "AST-013",
+      "family": "Environment",
+      "name": "Interior room",
+      "production": "Plan functional rooms and path; search/generate furniture and materials; modular assembly",
+      "acceptance": "Clearance, interaction, navigation, lighting, readability"
+    },
+    {
+      "id": "AST-014",
+      "family": "Environment",
+      "name": "Road kit",
+      "production": "Build spline and cross section; Meshy roadside assets; material and decal kit",
+      "acceptance": "Seams, lane width, grade, collisions, tire surfaces"
+    },
+    {
+      "id": "AST-015",
+      "family": "Environment",
+      "name": "Natural terrain",
+      "production": "Generate heightmaps and biome rules; find or create foliage/rocks; Unity Terrain",
+      "acceptance": "Slope and traversal, terrain seams, scale, culling, performance"
+    },
+    {
+      "id": "AST-016",
+      "family": "Environment",
+      "name": "Foliage",
+      "production": "Search or Meshy 3D; alpha textures, billboards, LOD and wind",
+      "acceptance": "Silhouette, alpha artifacts, LOD transitions, density and frame budget"
+    },
+    {
+      "id": "AST-017",
+      "family": "Environment",
+      "name": "Rock and cliff",
+      "production": "Meshy model variants or licensed set; UV, collider proxies and LOD",
+      "acceptance": "Grounding, intersection, scale, silhouette, rendering budget"
+    },
+    {
+      "id": "AST-018",
+      "family": "Environment",
+      "name": "Dungeon kit",
+      "production": "Specify room grid, sockets, floor and wall thickness; Meshy modules; bake navigation",
+      "acceptance": "Door width, connectivity, roof/camera, collision, no inaccessible routes"
+    },
+    {
+      "id": "AST-019",
+      "family": "Environment",
+      "name": "Voxel block materials",
+      "production": "Generate texture tile sets, palette and material atlas; procedural geometry",
+      "acceptance": "Tile seams, consistent scale, face occlusion, chunk seams"
+    },
+    {
+      "id": "AST-020",
+      "family": "Environment",
+      "name": "Water surface",
+      "production": "Shader and material; normal textures; procedural foam; Unity integration",
+      "acceptance": "Wave continuity, transparency, reflections, physics surface alignment"
+    },
+    {
+      "id": "AST-021",
+      "family": "Environment",
+      "name": "Sky and atmosphere",
+      "production": "Licensed HDRI or OpenAI/Meshy art converted to correct projection; lighting tuning",
+      "acceptance": "Seams, exposure, horizon, tone mapping, orientation"
+    },
+    {
+      "id": "AST-022",
+      "family": "Props",
+      "name": "Static decoration",
+      "production": "Search compatible asset or Meshy; optimize mesh and LOD; simple collider if needed",
+      "acceptance": "Scale, pivot, material, surface contact, no invisible obstruction"
+    },
+    {
+      "id": "AST-023",
+      "family": "Props",
+      "name": "Interactable door",
+      "production": "Meshy door and frame separately; hinge pivot, animation/collider, state component",
+      "acceptance": "Swing clearance, locked/unlocked state, collision sync and persistence"
+    },
+    {
+      "id": "AST-024",
+      "family": "Props",
+      "name": "Pickup item",
+      "production": "Meshy 3D or OpenAI/Meshy sprite; icon from same approved design; trigger prefab",
+      "acceptance": "Visual identity, size, pickup range and item data association"
+    },
+    {
+      "id": "AST-025",
+      "family": "Props",
+      "name": "Destructible prop",
+      "production": "Meshy source model; fracture into licensed derivative fragments; debris proxies",
+      "acceptance": "Fragments, mass budget, collision, pooled cleanup, visual continuity"
+    },
+    {
+      "id": "AST-026",
+      "family": "Props",
+      "name": "Tools and equipment",
+      "production": "Generate Meshy model; hand sockets, attachment points, variant textures",
+      "acceptance": "Grip alignment, usable orientation, animation and equip/unequip"
+    },
+    {
+      "id": "AST-027",
+      "family": "Props",
+      "name": "Building pieces",
+      "production": "Generate modular Meshy pieces to predefined dimensions; snap anchors and support metadata",
+      "acceptance": "All rotations, structural connections, no intersections, placement test"
+    },
+    {
+      "id": "AST-028",
+      "family": "2D",
+      "name": "Tileset",
+      "production": "Generate or acquire consistent tile set; slice, edge cleanup, atlas and rule tile setup",
+      "acceptance": "Neighbor transitions, pixel density, collision outlines, tile seam"
+    },
+    {
+      "id": "AST-029",
+      "family": "2D",
+      "name": "Parallax background",
+      "production": "OpenAI/Meshy image layers with intentional depth; mask; repeat if required",
+      "acceptance": "Seams, aspect ratios, camera coverage, depth ordering"
+    },
+    {
+      "id": "AST-030",
+      "family": "2D",
+      "name": "Sprite effect",
+      "production": "Generate image or use procedural code; align frames, atlas and pivot",
+      "acceptance": "Timing, alpha, looping, readability, frame budget"
+    },
+    {
+      "id": "AST-031",
+      "family": "2D",
+      "name": "Collectible icon",
+      "production": "Generate at target style; crop with safe margin; alpha or consistent background",
+      "acceptance": "Readable at target pixel size, color-independent meaning, UI states"
+    },
+    {
+      "id": "AST-032",
+      "family": "Materials",
+      "name": "PBR surface",
+      "production": "Find compatible maps or generate; derive separate licensed maps; normalize channel conventions",
+      "acceptance": "Albedo, normal orientation, roughness/metallic mapping, tiling and lighting"
+    },
+    {
+      "id": "AST-033",
+      "family": "Materials",
+      "name": "Stylized surface",
+      "production": "Palette, texture or procedural shader; align scale and lighting with art DNA",
+      "acceptance": "Color consistency, shader variants, readability across lighting"
+    },
+    {
+      "id": "AST-034",
+      "family": "Materials",
+      "name": "Decal",
+      "production": "OpenAI/Meshy or licensed image; alpha mask; correct blend and placement",
+      "acceptance": "Edge artifacts, depth bias, visible order and overdraw"
+    },
+    {
+      "id": "AST-035",
+      "family": "UI",
+      "name": "HUD and menu",
+      "production": "Design component system; produce icons with OpenAI/Meshy; implement native text, layout and states",
+      "acceptance": "Keyboard/gamepad/touch, safe area, contrast, localization, live data"
+    },
+    {
+      "id": "AST-036",
+      "family": "UI",
+      "name": "Font",
+      "production": "Find licensed fonts with required language glyph coverage; use TMP or supported text system",
+      "acceptance": "License, fallback glyphs, size, wrapping, dynamic layout"
+    },
+    {
+      "id": "AST-037",
+      "family": "UI",
+      "name": "Inventory and cards",
+      "production": "Generate art and icons; use data-driven native layout and live values",
+      "acceptance": "Card identity, legibility, dragging, keyboard, responsive layout"
+    },
+    {
+      "id": "AST-038",
+      "family": "Audio",
+      "name": "One shot SFX",
+      "production": "Search authorized source or approved generator; edit, normalize and import",
+      "acceptance": "Clipping, trigger timing, repetition, spatialization"
+    },
+    {
+      "id": "AST-039",
+      "family": "Audio",
+      "name": "Loop ambience",
+      "production": "Source or generate within rights; edit loop and blend transitions",
+      "acceptance": "Seam, loudness, spatial context, repeated play"
+    },
+    {
+      "id": "AST-040",
+      "family": "Audio",
+      "name": "Music and stems",
+      "production": "Authorized licensed tracks or generation; BPM metadata and transition points",
+      "acceptance": "Rights, beat sync, loop seams, mixer balance"
+    },
+    {
+      "id": "AST-041",
+      "family": "Audio",
+      "name": "Voice",
+      "production": "Authorized recorded/generated voice; pronunciation and subtitle alignment",
+      "acceptance": "Rights/consent, intelligibility, subtitle accuracy, correct triggers"
+    },
+    {
+      "id": "AST-042",
+      "family": "Animation",
+      "name": "Locomotion clips",
+      "production": "Meshy motion when available; retarget rig; adjust root motion and transitions",
+      "acceptance": "Stride, foot slip, pelvis, start/stop/turn, real movement alignment"
+    },
+    {
+      "id": "AST-043",
+      "family": "Animation",
+      "name": "Interaction clips",
+      "production": "Generate compatible motion; align hand/prop using IK and animation events",
+      "acceptance": "Exact contact time, reach, object attachment, interruption recovery"
+    },
+    {
+      "id": "AST-044",
+      "family": "Animation",
+      "name": "Facial and lip sync",
+      "production": "Rig blendshapes or bones; viseme mapping to authorized audio",
+      "acceptance": "Mouth timing, deformation, expression transitions, accessibility"
+    },
+    {
+      "id": "AST-045",
+      "family": "VFX",
+      "name": "Combat particles",
+      "production": "Unity particle system/VFX Graph; sprite generated via OpenAI/Meshy or licensed procedural source",
+      "acceptance": "Hit event sync, overdraw, no distracting or excessive flash"
+    },
+    {
+      "id": "AST-046",
+      "family": "VFX",
+      "name": "Weather and atmosphere",
+      "production": "Unity particles or shaders; bounded spawn and near-camera volumes",
+      "acceptance": "Long-session performance, transitions, visibility, accessibility"
+    },
+    {
+      "id": "AST-047",
+      "family": "Marketing",
+      "name": "Key art and store images",
+      "production": "OpenAI/Meshy art and authentic captured gameplay; compose to store specifications",
+      "acceptance": "No misleading gameplay claims, branding, rights, store dimensions"
+    },
+    {
+      "id": "AST-048",
+      "family": "Characters",
+      "name": "First-person arms",
+      "production": "Generate consistent reference art with OpenAI/Meshy, use Meshy for 3D arms and authorized rig, align hands and camera",
+      "acceptance": "No camera clipping, grip anchors, correct skeleton, animation and actual weapon interaction"
+    },
+    {
+      "id": "AST-049",
+      "family": "Characters",
+      "name": "Crowd archetype variants",
+      "production": "Use golden character and variation plan; acquire or generate only distinct silhouettes; shared rigs when valid",
+      "acceptance": "No obvious duplicates in test crowd, LOD and draw budget, rig integrity"
+    },
+    {
+      "id": "AST-050",
+      "family": "Characters",
+      "name": "Modular armor set",
+      "production": "Specify attachment sockets and character bounds before Meshy generation; post-process each item separately",
+      "acceptance": "Fits reference poses, no clipping in representative animations, independent equip/unequip"
+    },
+    {
+      "id": "AST-051",
+      "family": "Characters",
+      "name": "Hair and accessory set",
+      "production": "Generate or source approved reference; Meshy models for new 3D, test alpha/material and bone attachment",
+      "acceptance": "No transparency sorting artifacts, stable movement, budget and compatible rig"
+    },
+    {
+      "id": "AST-052",
+      "family": "Vehicles",
+      "name": "Vehicle interior",
+      "production": "Generate separate controls, dashboard and seat geometry from owned references via Meshy; align to vehicle scale",
+      "acceptance": "Driver eye line, steering wheel/pedal animation, collider and camera clearance"
+    },
+    {
+      "id": "AST-053",
+      "family": "Vehicles",
+      "name": "Vehicle damage parts",
+      "production": "Generate separable parts via Meshy or authorized existing model; prepare pivots, rigidbody and damage state variants",
+      "acceptance": "No disappearing functional geometry, stable fragment budget and correct reset"
+    },
+    {
+      "id": "AST-054",
+      "family": "Environment",
+      "name": "Procedural city landmarks",
+      "production": "Create modular planning footprint, Meshy landmark models, OpenAI/Meshy visual references and material variants",
+      "acceptance": "Navigable approach, silhouette readable, collision, distance LOD and world scale"
+    },
+    {
+      "id": "AST-055",
+      "family": "Environment",
+      "name": "Bridge and tunnel kit",
+      "production": "Create modular segments with declared cross-section, sockets, slope and clearance; Meshy generation or existing asset",
+      "acceptance": "No gap, correct wheel/player clearance, colliders and NavMesh"
+    },
+    {
+      "id": "AST-056",
+      "family": "Environment",
+      "name": "Cave and rock modular set",
+      "production": "Define entrance and tunnel sockets; Meshy rock variants plus authorized seamless surfaces",
+      "acceptance": "No visible seam, reachable paths, collision and lighting"
+    },
+    {
+      "id": "AST-057",
+      "family": "Environment",
+      "name": "Indoor lighting kit",
+      "production": "Source or generate lamps and meshes, configure Unity lights and bake/real-time policy",
+      "acceptance": "No missing materials, consistent exposure, light bounds and GPU budget"
+    },
+    {
+      "id": "AST-058",
+      "family": "Environment",
+      "name": "Water shoreline kit",
+      "production": "Generate or source rock/sand/foam art, author Unity water/shore materials and geometry",
+      "acceptance": "No visible seams, correct depth transition, physics/render agreement"
+    },
+    {
+      "id": "AST-059",
+      "family": "Props",
+      "name": "Modular weapon parts",
+      "production": "Meshy for new 3D models from consistent references; separate animation components and sockets",
+      "acceptance": "Grip/aim alignment, collision and animation, no missing pieces"
+    },
+    {
+      "id": "AST-060",
+      "family": "Props",
+      "name": "Puzzle interactable set",
+      "production": "Generate visual language with OpenAI/Meshy; prepare distinct states and tactile/audio feedback",
+      "acceptance": "Every state distinguishable, correct target, color-independent feedback"
+    },
+    {
+      "id": "AST-061",
+      "family": "Props",
+      "name": "Sports equipment",
+      "production": "Specify rule-critical dimensions, source or Meshy model, separate visual collider and mass targets",
+      "acceptance": "Calibrated bounce/size, visible ball at camera distance, valid scoring collision"
+    },
+    {
+      "id": "AST-062",
+      "family": "Props",
+      "name": "Building machinery",
+      "production": "Generate Meshy components with typed ports, movement pivots and modular dimensions",
+      "acceptance": "Ports align, animation/collision matches state, runtime interactions"
+    },
+    {
+      "id": "AST-063",
+      "family": "2D",
+      "name": "Isometric tileset",
+      "production": "Create perspective/grid spec; generate via OpenAI/Meshy and post-process edges and masks",
+      "acceptance": "Grid alignment, seams, overlap priority, readability at target pixel size"
+    },
+    {
+      "id": "AST-064",
+      "family": "2D",
+      "name": "Terrain autotile set",
+      "production": "Specify adjacency masks and variants, generate style-matched sprites and atlas",
+      "acceptance": "Test every supported adjacency and edge combination, no gaps"
+    },
+    {
+      "id": "AST-065",
+      "family": "2D",
+      "name": "Directional character sheet",
+      "production": "Generate consistent approved views/poses, separate frames and register pelvis/feet",
+      "acceptance": "Direction changes, same proportions and palette, loop and sprite pivots"
+    },
+    {
+      "id": "AST-066",
+      "family": "2D",
+      "name": "Board and card illustration",
+      "production": "Produce illustrations with OpenAI/Meshy; render actual text separately in Unity",
+      "acceptance": "Text clarity, consistent style, no hidden info leakage, localization fit"
+    },
+    {
+      "id": "AST-067",
+      "family": "UI",
+      "name": "Controller glyph atlas",
+      "production": "Source licensed icons or generate original generic ones; map actual bindings per device",
+      "acceptance": "Correct action display after remapping, readable sizes, platform-specific rules"
+    },
+    {
+      "id": "AST-068",
+      "family": "UI",
+      "name": "Responsive panel component",
+      "production": "Generate panel decoration only where needed; build native layout, anchors, focus and state variants",
+      "acceptance": "Multiple aspect ratios, long translations, keyboard/gamepad navigation"
+    },
+    {
+      "id": "AST-069",
+      "family": "UI",
+      "name": "Minimap icons",
+      "production": "Create silhouette and shape-based distinctions; map world position separately",
+      "acceptance": "Correct scale, rotation, markers and color-independent readability"
+    },
+    {
+      "id": "AST-070",
+      "family": "Materials",
+      "name": "Trim sheet",
+      "production": "Generate or source tileable bands; assign consistent UV density and material channels",
+      "acceptance": "No bleed at mip levels, aligned seams, correct metallic/roughness conversion"
+    },
+    {
+      "id": "AST-071",
+      "family": "Materials",
+      "name": "Terrain blend layers",
+      "production": "Find or generate tileable soil, grass, rock and wet variations; configure terrain layers",
+      "acceptance": "Seamless transitions, color consistency, compression and material budget"
+    },
+    {
+      "id": "AST-072",
+      "family": "Materials",
+      "name": "Emission mask",
+      "production": "Generate visual source, isolate emission channel and preserve underlying texture",
+      "acceptance": "No unintended glowing surfaces, HDR exposure, performance and flash safety"
+    },
+    {
+      "id": "AST-073",
+      "family": "Animation",
+      "name": "Quadruped locomotion",
+      "production": "Use approved rig; source or Meshy animation where supported; correct foot phase via IK",
+      "acceptance": "Ground contact, gait transition, slopes and root motion alignment"
+    },
+    {
+      "id": "AST-074",
+      "family": "Animation",
+      "name": "Weapon reload clip",
+      "production": "Create or acquire rig-compatible clip, align magazine/hand anchors and gameplay commit marker",
+      "acceptance": "No ammo/animation mismatch, interruptions, hand contacts and camera view"
+    },
+    {
+      "id": "AST-075",
+      "family": "Animation",
+      "name": "Vehicle entry and exit",
+      "production": "Coordinate door, character rig and seat anchors; use authored or authorized retargeted clips",
+      "acceptance": "Door collision, seat alignment, safe exit and cancel transition"
+    },
+    {
+      "id": "AST-076",
+      "family": "Animation",
+      "name": "Combat reaction suite",
+      "production": "Retarget or generate compatible clips, choose deterministic direction/state rules",
+      "acceptance": "Correct impact direction, recovery, interrupted animation and no permanent stun"
+    },
+    {
+      "id": "AST-077",
+      "family": "Audio",
+      "name": "UI feedback palette",
+      "production": "Find or generate authorized sound effects with consistent loudness and short durations",
+      "acceptance": "No excessive repetition or clipping, settings and input feedback"
+    },
+    {
+      "id": "AST-078",
+      "family": "Audio",
+      "name": "Engine loop layers",
+      "production": "Use licensed or authorized audio, align RPM bands and crossfade layers",
+      "acceptance": "No abrupt seam, consistent RPM response, no clipping at combined gain"
+    },
+    {
+      "id": "AST-079",
+      "family": "Audio",
+      "name": "Rhythm timing chart assets",
+      "production": "Use authorized original music and annotate beat timestamps; schedule DSP playback",
+      "acceptance": "Beat alignment, rights, pause/resume, calibrated input and no false timing claims"
+    },
+    {
+      "id": "AST-080",
+      "family": "VFX",
+      "name": "Trail and slash",
+      "production": "Use Unity trails or procedural mesh; generated source textures only when necessary",
+      "acceptance": "Contact alignment, frame-independent emission, bounds and accessibility"
+    },
+    {
+      "id": "AST-081",
+      "family": "VFX",
+      "name": "Destruction debris",
+      "production": "Prepare pooled physics or particle effects with clear lifetime and budget",
+      "acceptance": "No runaway objects, collider cleanup, effect not obscuring gameplay"
+    },
+    {
+      "id": "AST-082",
+      "family": "VFX",
+      "name": "Weather transition layers",
+      "production": "Author Unity weather parameters and particle fields; use generated textures if needed",
+      "acceptance": "Smooth state transitions, indoor exclusion, frame time and photosensitivity"
+    },
+    {
+      "id": "AST-083",
+      "family": "Marketing",
+      "name": "Gameplay capture set",
+      "production": "Capture real final candidate footage and screenshots; compose authorized generated art separately",
+      "acceptance": "No misleading rendering, correct build, aspect ratio, branding rights"
+    }
+  ]
+}

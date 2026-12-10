@@ -1,0 +1,19 @@
+{
+  "evidence": [
+    {
+      "id": "EV-001",
+      "requirementIds": [],
+      "testId": "",
+      "commit": "",
+      "buildSha256": "",
+      "environment": {},
+      "seed": null,
+      "startedAt": "",
+      "endedAt": "",
+      "artifactPaths": [],
+      "artifactHashes": {},
+      "observations": {},
+      "status": "NOT_RUN"
+    }
+  ]
+}

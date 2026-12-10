@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "requirementIds": [],
+      "dependencies": [],
+      "acceptanceOracle": "",
+      "requiredCapabilities": [],
+      "budget": null,
+      "risk": "",
+      "rollbackPoint": null,
+      "attempts": 0,
+      "status": "NOT_RUN",
+      "evidenceIds": []
+    }
+  ],
+  "activeProviderTaskIds": [],
+  "nextTask": null
+}

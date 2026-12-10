@@ -1,0 +1,20 @@
+{
+  "defects": [
+    {
+      "id": "BUG-001",
+      "severity": "",
+      "requirementIds": [],
+      "buildHash": "",
+      "seed": null,
+      "environment": "",
+      "steps": [],
+      "expected": "",
+      "actual": "",
+      "evidenceIds": [],
+      "rootCause": "",
+      "fixCommit": "",
+      "regressionTests": [],
+      "status": "OPEN"
+    }
+  ]
+}

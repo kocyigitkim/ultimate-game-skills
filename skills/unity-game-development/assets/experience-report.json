@@ -1,0 +1,23 @@
+{
+  "hypotheses": [],
+  "criteria": [],
+  "aiAssessment": {
+    "status": "NOT_RUN",
+    "observations": []
+  },
+  "behavioral": {
+    "status": "NOT_RUN",
+    "sessions": [],
+    "participantOrigin": "",
+    "metrics": {}
+  },
+  "humanAssessment": {
+    "status": "NOT_RUN",
+    "sampleSize": 0,
+    "consentMethod": "",
+    "instrument": "",
+    "results": [],
+    "limitations": []
+  },
+  "conclusion": "FUN_UNTESTED"
+}

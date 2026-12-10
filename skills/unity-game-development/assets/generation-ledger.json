@@ -1,0 +1,23 @@
+{
+  "allowances": [],
+  "tasks": [
+    {
+      "id": "GEN-001",
+      "assetRequirementId": "",
+      "provider": "",
+      "providerTaskId": null,
+      "briefHash": null,
+      "referenceHashes": [],
+      "model": null,
+      "options": {},
+      "estimatedCost": null,
+      "reservedCost": null,
+      "actualCost": null,
+      "costUnit": null,
+      "outputHashes": [],
+      "attempt": 0,
+      "status": "NOT_RUN",
+      "evidenceIds": []
+    }
+  ]
+}

@@ -1,0 +1,1266 @@
+{
+  "version": "2.0.0-alpha.2",
+  "count": 140,
+  "records": [
+    {
+      "id": "GEN-001",
+      "family": "Action",
+      "name": "Hack and slash",
+      "coreLoop": "Move, attack, chain, evade, reward",
+      "algorithmCandidates": "combo, hitbox, animation cancel, targeting",
+      "assetBOM": "characters, weapons, arenas, impact VFX",
+      "acceptance": "hit windows, combo legality, recovery, encounter clear"
+    },
+    {
+      "id": "GEN-002",
+      "family": "Action",
+      "name": "Beat em up",
+      "coreLoop": "Advance, crowd control, defeat waves",
+      "algorithmCandidates": "lane movement, crowd steering, encounter gates",
+      "assetBOM": "fighters, street kits, enemies, VFX",
+      "acceptance": "all waves clear, knockback, co-op camera"
+    },
+    {
+      "id": "GEN-003",
+      "family": "Action",
+      "name": "Character action",
+      "coreLoop": "Learn enemy tells, chain style moves",
+      "algorithmCandidates": "combo graph, score multiplier, lock-on",
+      "assetBOM": "hero rigs, enemy rigs, arena",
+      "acceptance": "style scoring, cancel rules, boss phase reachability"
+    },
+    {
+      "id": "GEN-004",
+      "family": "Action",
+      "name": "Soulslike",
+      "coreLoop": "Explore, commit attacks, recover, improve",
+      "algorithmCandidates": "stamina, invulnerability windows, checkpoint, boss FSM",
+      "assetBOM": "world kits, bosses, weapons, armor",
+      "acceptance": "telegraphs, stamina boundaries, death recovery"
+    },
+    {
+      "id": "GEN-005",
+      "family": "Action",
+      "name": "Monster hunting",
+      "coreLoop": "Track, prepare, hunt, craft",
+      "algorithmCandidates": "part damage, behavior tree, loot table",
+      "assetBOM": "creatures, habitats, equipment",
+      "acceptance": "part break, phase changes, crafting conservation"
+    },
+    {
+      "id": "GEN-006",
+      "family": "Action",
+      "name": "Musou",
+      "coreLoop": "Traverse battlefield, defeat formations",
+      "algorithmCandidates": "spatial partition, crowd AI, pooled attacks",
+      "assetBOM": "troops, battlefield, effects",
+      "acceptance": "crowd load, objective transitions, targeting"
+    },
+    {
+      "id": "GEN-007",
+      "family": "Shooter",
+      "name": "FPS",
+      "coreLoop": "Aim, move, fire, reload, win",
+      "algorithmCandidates": "raycast/projectile, recoil, hitbox, AI cover",
+      "assetBOM": "weapon rigs, maps, audio",
+      "acceptance": "hit accuracy, reload, aim latency, complete match"
+    },
+    {
+      "id": "GEN-008",
+      "family": "Shooter",
+      "name": "TPS",
+      "coreLoop": "Move, aim, use cover, defeat",
+      "algorithmCandidates": "camera collision, aim alignment, cover graph",
+      "assetBOM": "characters, weapons, cover kits",
+      "acceptance": "occlusion, crosshair alignment, shoulder swap"
+    },
+    {
+      "id": "GEN-009",
+      "family": "Shooter",
+      "name": "Tactical shooter",
+      "coreLoop": "Plan, coordinate, execute rounds",
+      "algorithmCandidates": "sound propagation, navigation, server authority",
+      "assetBOM": "maps, equipment, footsteps",
+      "acceptance": "round state, visibility, fair spawn, latency"
+    },
+    {
+      "id": "GEN-010",
+      "family": "Shooter",
+      "name": "Arena shooter",
+      "coreLoop": "Acquire pickups, fight, respawn",
+      "algorithmCandidates": "spawn scoring, movement, projectile, item timer",
+      "assetBOM": "arena, weapons, pickup icons",
+      "acceptance": "spawn safety, item timing, score rules"
+    },
+    {
+      "id": "GEN-011",
+      "family": "Shooter",
+      "name": "Boomer shooter",
+      "coreLoop": "Explore, shoot, collect keys, exit",
+      "algorithmCandidates": "sector graph, hitscan, enemy FSM",
+      "assetBOM": "retro sprites/models, modular maps",
+      "acceptance": "key reachability, secret routes, ammo budget"
+    },
+    {
+      "id": "GEN-012",
+      "family": "Shooter",
+      "name": "Extraction shooter",
+      "coreLoop": "Enter, loot, survive, extract",
+      "algorithmCandidates": "inventory, extraction state, authority, persistence",
+      "assetBOM": "map, equipment, loot, UI",
+      "acceptance": "extraction atomicity, disconnect, item duplication"
+    },
+    {
+      "id": "GEN-013",
+      "family": "Shooter",
+      "name": "Battle royale",
+      "coreLoop": "Land, loot, survive shrinking area",
+      "algorithmCandidates": "spatial interest, zone scheduling, matchmaking",
+      "assetBOM": "large map, weapons, characters",
+      "acceptance": "last survivor, zone timing, server load"
+    },
+    {
+      "id": "GEN-014",
+      "family": "Shooter",
+      "name": "Bullet hell",
+      "coreLoop": "Read pattern, dodge, shoot, survive",
+      "algorithmCandidates": "object pool, parametric trajectories, collision",
+      "assetBOM": "bullet sprites, bosses, VFX",
+      "acceptance": "pattern solvability, dense projectile load"
+    },
+    {
+      "id": "GEN-015",
+      "family": "Shooter",
+      "name": "Twin stick",
+      "coreLoop": "Move and aim independently, clear waves",
+      "algorithmCandidates": "independent input, wave FSM, steering",
+      "assetBOM": "top-down sprites/models, arenas",
+      "acceptance": "dual input, wave progression, crowd load"
+    },
+    {
+      "id": "GEN-016",
+      "family": "Shooter",
+      "name": "Rail shooter",
+      "coreLoop": "Track along route, aim, score",
+      "algorithmCandidates": "spline movement, spawn timeline, targeting",
+      "assetBOM": "scenes, targets, camera rail",
+      "acceptance": "timeline reachability, missed shots, scoring"
+    },
+    {
+      "id": "GEN-017",
+      "family": "Shooter",
+      "name": "Looter shooter",
+      "coreLoop": "Fight, loot, equip, repeat",
+      "algorithmCandidates": "weighted loot, rarity constraints, stat stacking",
+      "assetBOM": "guns, gear, inventory UI",
+      "acceptance": "drop distribution, inventory, progression"
+    },
+    {
+      "id": "GEN-018",
+      "family": "Racing",
+      "name": "Arcade racing",
+      "coreLoop": "Accelerate, steer, boost, finish",
+      "algorithmCandidates": "slip approximation, spline path, checkpoints",
+      "assetBOM": "cars, tracks, HUD, engine audio",
+      "acceptance": "lap ordering, control feel, recover from crashes"
+    },
+    {
+      "id": "GEN-019",
+      "family": "Racing",
+      "name": "Simulation racing",
+      "coreLoop": "Drive, manage grip, brake, race",
+      "algorithmCandidates": "tire slip, suspension, drivetrain, racing line",
+      "assetBOM": "separate wheel/body rigs, tracks, gauges",
+      "acceptance": "traction curves, braking, shift state, AI lap"
+    },
+    {
+      "id": "GEN-020",
+      "family": "Racing",
+      "name": "Kart racing",
+      "coreLoop": "Race, use items, avoid hazards",
+      "algorithmCandidates": "drift boost, item weighting, AI path",
+      "assetBOM": "karts, cartoon tracks, pickups",
+      "acceptance": "item rules, boost timing, race finish"
+    },
+    {
+      "id": "GEN-021",
+      "family": "Racing",
+      "name": "Rally",
+      "coreLoop": "Read route, manage surfaces, finish stages",
+      "algorithmCandidates": "surface friction, pace note, spline, timing",
+      "assetBOM": "rally cars, varied terrain, audio",
+      "acceptance": "stage timing, surface transitions, recovery"
+    },
+    {
+      "id": "GEN-022",
+      "family": "Racing",
+      "name": "Drag racing",
+      "coreLoop": "Launch, shift, finish straight",
+      "algorithmCandidates": "gear ratios, torque curve, reaction timing",
+      "assetBOM": "cars, strip, tachometer",
+      "acceptance": "launch false start, shift timing, winner"
+    },
+    {
+      "id": "GEN-023",
+      "family": "Racing",
+      "name": "Drift",
+      "coreLoop": "Initiate slip, sustain line, score",
+      "algorithmCandidates": "slip angle, yaw control, score accumulation",
+      "assetBOM": "cars, smoke, drift circuits",
+      "acceptance": "score gating, contact, drift transition"
+    },
+    {
+      "id": "GEN-024",
+      "family": "Racing",
+      "name": "Open world racing",
+      "coreLoop": "Explore, trigger events, race, upgrade",
+      "algorithmCandidates": "streaming, traffic AI, route graph",
+      "assetBOM": "city road kit, cars, landmarks",
+      "acceptance": "seamless route, events, traffic, persistence"
+    },
+    {
+      "id": "GEN-025",
+      "family": "Racing",
+      "name": "Futuristic racing",
+      "coreLoop": "Race high-speed routes, boost, evade",
+      "algorithmCandidates": "spline orientation, collision sweep, AI lookahead",
+      "assetBOM": "hover vehicles, neon tracks",
+      "acceptance": "high-speed tunneling, camera, checkpoint"
+    },
+    {
+      "id": "GEN-026",
+      "family": "Platformer",
+      "name": "2D platformer",
+      "coreLoop": "Jump, traverse, collect, finish",
+      "algorithmCandidates": "2D controller, coyote time, reachability",
+      "assetBOM": "tilesets, sprites, platforms",
+      "acceptance": "jump metrics, gaps, respawn, complete levels"
+    },
+    {
+      "id": "GEN-027",
+      "family": "Platformer",
+      "name": "3D platformer",
+      "coreLoop": "Move camera, jump, collect, explore",
+      "algorithmCandidates": "capsule sweep, camera occlusion, platform attachment",
+      "assetBOM": "hero, modular worlds, collectibles",
+      "acceptance": "moving platforms, camera, ledge reach"
+    },
+    {
+      "id": "GEN-028",
+      "family": "Platformer",
+      "name": "Precision platformer",
+      "coreLoop": "Attempt challenge, fail, retry",
+      "algorithmCandidates": "input buffer, fixed tick, trajectory solver",
+      "assetBOM": "clear hazard tiles, effects",
+      "acceptance": "frame consistency, restart speed, required jump"
+    },
+    {
+      "id": "GEN-029",
+      "family": "Platformer",
+      "name": "Puzzle platformer",
+      "coreLoop": "Observe, manipulate, traverse",
+      "algorithmCandidates": "state graph, physics puzzle, switches",
+      "assetBOM": "mechanisms, movable props, tiles",
+      "acceptance": "solver, reset, no softlock"
+    },
+    {
+      "id": "GEN-030",
+      "family": "Platformer",
+      "name": "Cinematic platformer",
+      "coreLoop": "Traverse authored scenes, reveal story",
+      "algorithmCandidates": "animation state, camera rail, scripted events",
+      "assetBOM": "scene kit, cinematic characters",
+      "acceptance": "event order, skip, checkpoint"
+    },
+    {
+      "id": "GEN-031",
+      "family": "Platformer",
+      "name": "Metroidvania",
+      "coreLoop": "Explore, unlock abilities, revisit",
+      "algorithmCandidates": "ability-gated graph, map, save",
+      "assetBOM": "biomes, enemies, doors, icons",
+      "acceptance": "lock-key reachability, backtracking, map state"
+    },
+    {
+      "id": "GEN-032",
+      "family": "RPG",
+      "name": "Action RPG",
+      "coreLoop": "Fight, collect, level, explore",
+      "algorithmCandidates": "combat stats, loot, quest graph",
+      "assetBOM": "characters, weapons, worlds, inventory",
+      "acceptance": "stat invariants, quest completion, loot"
+    },
+    {
+      "id": "GEN-033",
+      "family": "RPG",
+      "name": "JRPG",
+      "coreLoop": "Explore, battle, advance story",
+      "algorithmCandidates": "turn scheduler, party stats, dialogue graph",
+      "assetBOM": "party sprites/rigs, UI, locations",
+      "acceptance": "turn order, status, endings"
+    },
+    {
+      "id": "GEN-034",
+      "family": "RPG",
+      "name": "CRPG",
+      "coreLoop": "Choose dialogue, explore, tactical combat",
+      "algorithmCandidates": "skill checks, branching graph, pathfinding",
+      "assetBOM": "portraits, maps, items",
+      "acceptance": "branch consistency, party states, quests"
+    },
+    {
+      "id": "GEN-035",
+      "family": "RPG",
+      "name": "Tactical RPG",
+      "coreLoop": "Position units, attack, resolve turns",
+      "algorithmCandidates": "grid, A*, line of sight, action points",
+      "assetBOM": "units, battle maps, icons",
+      "acceptance": "legal moves, initiative, victory"
+    },
+    {
+      "id": "GEN-036",
+      "family": "RPG",
+      "name": "Dungeon crawler",
+      "coreLoop": "Explore rooms, combat, upgrade",
+      "algorithmCandidates": "dungeon graph, loot, encounter budget",
+      "assetBOM": "dungeon kits, monsters, equipment",
+      "acceptance": "seed reachability, resources, return path"
+    },
+    {
+      "id": "GEN-037",
+      "family": "RPG",
+      "name": "MMORPG",
+      "coreLoop": "Quest, socialize, trade, raid",
+      "algorithmCandidates": "replication, persistence, interest management",
+      "assetBOM": "large world, avatars, UI",
+      "acceptance": "server load, transactions, recovery"
+    },
+    {
+      "id": "GEN-038",
+      "family": "RPG",
+      "name": "Creature collector",
+      "coreLoop": "Explore, collect, train, battle",
+      "algorithmCandidates": "capture probability, evolution graph, turn combat",
+      "assetBOM": "creatures, habitats, icons",
+      "acceptance": "capture constraints, evolution, team limits"
+    },
+    {
+      "id": "GEN-039",
+      "family": "Strategy",
+      "name": "RTS",
+      "coreLoop": "Gather, build, command, win",
+      "algorithmCandidates": "flow fields, formation, resource graph",
+      "assetBOM": "units, structures, maps",
+      "acceptance": "unit pathing, build legality, AI strategy"
+    },
+    {
+      "id": "GEN-040",
+      "family": "Strategy",
+      "name": "Turn based strategy",
+      "coreLoop": "Plan moves, resolve actions, end turn",
+      "algorithmCandidates": "grid search, turn FSM, influence map",
+      "assetBOM": "units, tiles, UI",
+      "acceptance": "legal actions, AI completion, end conditions"
+    },
+    {
+      "id": "GEN-041",
+      "family": "Strategy",
+      "name": "Grand strategy",
+      "coreLoop": "Manage states, diplomacy, war",
+      "algorithmCandidates": "graph, influence, agent simulation",
+      "assetBOM": "maps, flags, dashboards",
+      "acceptance": "long simulation, resource conservation"
+    },
+    {
+      "id": "GEN-042",
+      "family": "Strategy",
+      "name": "4X",
+      "coreLoop": "Explore, expand, exploit, compete",
+      "algorithmCandidates": "procedural map, research DAG, diplomacy",
+      "assetBOM": "tiles, units, cities, tech icons",
+      "acceptance": "map fairness, victory paths, AI turns"
+    },
+    {
+      "id": "GEN-043",
+      "family": "Strategy",
+      "name": "Auto battler",
+      "coreLoop": "Buy, position, combine, simulate",
+      "algorithmCandidates": "shop sampling, combat resolution, matchmaking",
+      "assetBOM": "units, board, shop UI",
+      "acceptance": "synergies, combat deterministic oracle, economy"
+    },
+    {
+      "id": "GEN-044",
+      "family": "Strategy",
+      "name": "MOBA",
+      "coreLoop": "Choose hero, farm, team fight, objectives",
+      "algorithmCandidates": "lanes, minion AI, ability FSM, netcode",
+      "assetBOM": "heroes, map, spells, HUD",
+      "acceptance": "ability timing, objective rules, network fairness"
+    },
+    {
+      "id": "GEN-045",
+      "family": "Strategy",
+      "name": "Tower defense",
+      "coreLoop": "Build towers, survive waves",
+      "algorithmCandidates": "path validation, target priority, wave economy",
+      "assetBOM": "towers, enemies, tracks, effects",
+      "acceptance": "route remains valid, damage, wave completion"
+    },
+    {
+      "id": "GEN-046",
+      "family": "Strategy",
+      "name": "Wargame",
+      "coreLoop": "Plan movement, resolve engagements",
+      "algorithmCandidates": "hex graph, LOS, combat tables",
+      "assetBOM": "map, unit markers, UI",
+      "acceptance": "rules, supply, legal movement"
+    },
+    {
+      "id": "GEN-047",
+      "family": "Strategy",
+      "name": "Real time tactics",
+      "coreLoop": "Command squads, capture objectives",
+      "algorithmCandidates": "formation, influence, cover, behavior tree",
+      "assetBOM": "squads, arenas, cover",
+      "acceptance": "objective logic, formation, pathfinding"
+    },
+    {
+      "id": "GEN-048",
+      "family": "Simulation",
+      "name": "Life simulator",
+      "coreLoop": "Manage needs, relationships, time",
+      "algorithmCandidates": "utility AI, scheduler, relationship graph",
+      "assetBOM": "avatars, homes, objects",
+      "acceptance": "need bounds, schedules, save"
+    },
+    {
+      "id": "GEN-049",
+      "family": "Simulation",
+      "name": "Vehicle simulator",
+      "coreLoop": "Operate vehicle realistically",
+      "algorithmCandidates": "physics, drivetrain, controls, instrumentation",
+      "assetBOM": "vehicle model, cockpit, environment",
+      "acceptance": "measured handling, controls, state recovery"
+    },
+    {
+      "id": "GEN-050",
+      "family": "Simulation",
+      "name": "Flight simulator",
+      "coreLoop": "Taxi, take off, navigate, land",
+      "algorithmCandidates": "lift/drag, quaternion, PID",
+      "assetBOM": "aircraft parts, cockpit, airports",
+      "acceptance": "stall response, landing, controller mapping"
+    },
+    {
+      "id": "GEN-051",
+      "family": "Simulation",
+      "name": "Train simulator",
+      "coreLoop": "Drive timetable, signal, stop",
+      "algorithmCandidates": "rail graph, braking, signal FSM",
+      "assetBOM": "trains, tracks, stations",
+      "acceptance": "signal rules, stop distance, schedule"
+    },
+    {
+      "id": "GEN-052",
+      "family": "Simulation",
+      "name": "Ship simulator",
+      "coreLoop": "Navigate, steer, dock",
+      "algorithmCandidates": "buoyancy, drag, current, PID",
+      "assetBOM": "ships, water, ports",
+      "acceptance": "stability, docking, collision"
+    },
+    {
+      "id": "GEN-053",
+      "family": "Simulation",
+      "name": "Farming simulator",
+      "coreLoop": "Plant, grow, harvest, sell",
+      "algorithmCandidates": "calendar, growth state, weather, economy",
+      "assetBOM": "crops, farm tools, land",
+      "acceptance": "growth, inventory, season transitions"
+    },
+    {
+      "id": "GEN-054",
+      "family": "Simulation",
+      "name": "Business simulator",
+      "coreLoop": "Invest, operate, manage revenue",
+      "algorithmCandidates": "discrete event, demand, accounting",
+      "assetBOM": "business props, dashboards",
+      "acceptance": "ledger, pricing, long-run balance"
+    },
+    {
+      "id": "GEN-055",
+      "family": "Simulation",
+      "name": "Physics sandbox",
+      "coreLoop": "Place objects, simulate, experiment",
+      "algorithmCandidates": "rigidbody, constraints, CCD",
+      "assetBOM": "physics props, tools",
+      "acceptance": "stable constraints, reset, save"
+    },
+    {
+      "id": "GEN-056",
+      "family": "Simulation",
+      "name": "Construction simulator",
+      "coreLoop": "Operate equipment, build tasks",
+      "algorithmCandidates": "IK, hydraulics approximation, task graph",
+      "assetBOM": "machinery, construction kit",
+      "acceptance": "tool interaction, task order, collision"
+    },
+    {
+      "id": "GEN-057",
+      "family": "Simulation",
+      "name": "Space simulator",
+      "coreLoop": "Fly, orbit, dock, trade",
+      "algorithmCandidates": "orbital integration, quaternion, docking",
+      "assetBOM": "ships, stations, space environment",
+      "acceptance": "orbit error, docking, navigation"
+    },
+    {
+      "id": "GEN-058",
+      "family": "Simulation",
+      "name": "Medical training",
+      "coreLoop": "Practice defined procedure in simulation",
+      "algorithmCandidates": "task graph, state validation, feedback",
+      "assetBOM": "licensed educational props, UI",
+      "acceptance": "procedure reviewed by domain expert; no clinical accuracy claim without evidence"
+    },
+    {
+      "id": "GEN-059",
+      "family": "Management",
+      "name": "City builder",
+      "coreLoop": "Zone, build, service, grow",
+      "algorithmCandidates": "road graph, traffic, demand, agent model",
+      "assetBOM": "roads, buildings, UI",
+      "acceptance": "routing, service coverage, long-run economy"
+    },
+    {
+      "id": "GEN-060",
+      "family": "Management",
+      "name": "Colony simulator",
+      "coreLoop": "Assign tasks, survive, expand",
+      "algorithmCandidates": "job scheduler, utility AI, resources",
+      "assetBOM": "colonists, structures, terrain",
+      "acceptance": "task starvation, survival, saves"
+    },
+    {
+      "id": "GEN-061",
+      "family": "Management",
+      "name": "Factory automation",
+      "coreLoop": "Design production chains, optimize throughput",
+      "algorithmCandidates": "flow network, queues, discrete event",
+      "assetBOM": "machines, conveyors, resources",
+      "acceptance": "mass conservation, throughput, deadlock"
+    },
+    {
+      "id": "GEN-062",
+      "family": "Management",
+      "name": "Tycoon",
+      "coreLoop": "Build business, serve customers, reinvest",
+      "algorithmCandidates": "queueing, demand, budget model",
+      "assetBOM": "facility, customers, UI",
+      "acceptance": "cash ledger, service, scaling"
+    },
+    {
+      "id": "GEN-063",
+      "family": "Management",
+      "name": "Hospital management",
+      "coreLoop": "Assign staff, patients, resources",
+      "algorithmCandidates": "queues, scheduling, priority",
+      "assetBOM": "rooms, staff, icons",
+      "acceptance": "patient flow, queue starvation, financial ledger"
+    },
+    {
+      "id": "GEN-064",
+      "family": "Management",
+      "name": "Restaurant management",
+      "coreLoop": "Prepare orders, serve, upgrade",
+      "algorithmCandidates": "job DAG, queue, scheduling",
+      "assetBOM": "food, kitchen, diners",
+      "acceptance": "order completion, resource count, queue"
+    },
+    {
+      "id": "GEN-065",
+      "family": "Management",
+      "name": "Logistics management",
+      "coreLoop": "Route freight, assign vehicles, fulfill",
+      "algorithmCandidates": "VRP, shortest path, inventory",
+      "assetBOM": "vehicles, depots, maps",
+      "acceptance": "capacity, delivery constraints, inventory conservation"
+    },
+    {
+      "id": "GEN-066",
+      "family": "Management",
+      "name": "Theme park management",
+      "coreLoop": "Build attractions, manage guests",
+      "algorithmCandidates": "queueing, graph, utility AI",
+      "assetBOM": "rides, paths, guests",
+      "acceptance": "queue, connectivity, budgets"
+    },
+    {
+      "id": "GEN-067",
+      "family": "Survival",
+      "name": "Survival crafting",
+      "coreLoop": "Gather, craft, eat, shelter",
+      "algorithmCandidates": "resource graph, inventory, needs",
+      "assetBOM": "tools, resources, environment",
+      "acceptance": "recipe legality, resource flow, survival"
+    },
+    {
+      "id": "GEN-068",
+      "family": "Survival",
+      "name": "Open world survival",
+      "coreLoop": "Explore, gather, build, endure",
+      "algorithmCandidates": "streaming, weather, survival stats",
+      "assetBOM": "biomes, structures, creatures",
+      "acceptance": "world seams, persistence, resource availability"
+    },
+    {
+      "id": "GEN-069",
+      "family": "Survival",
+      "name": "Base defense",
+      "coreLoop": "Build, upgrade, survive assaults",
+      "algorithmCandidates": "placement grid, wave schedule, pathfinding",
+      "assetBOM": "walls, turrets, enemies",
+      "acceptance": "placement, attack route, repair"
+    },
+    {
+      "id": "GEN-070",
+      "family": "Survival",
+      "name": "Cooperative survival",
+      "coreLoop": "Share resources, build, survive",
+      "algorithmCandidates": "authority, inventory transactions, team state",
+      "assetBOM": "avatars, tools, base kit",
+      "acceptance": "disconnect, shared state, duplication"
+    },
+    {
+      "id": "GEN-071",
+      "family": "Sandbox",
+      "name": "Voxel sandbox",
+      "coreLoop": "Mine, build, explore",
+      "algorithmCandidates": "greedy meshing, chunk streaming, voxel raycast",
+      "assetBOM": "block materials, tools, icons",
+      "acceptance": "chunk seams, edit persistence, physics"
+    },
+    {
+      "id": "GEN-072",
+      "family": "Sandbox",
+      "name": "Destruction sandbox",
+      "coreLoop": "Interact, break, observe",
+      "algorithmCandidates": "fracture, constraint break, debris pooling",
+      "assetBOM": "destructible meshes, effects",
+      "acceptance": "fragment budget, collisions, replay"
+    },
+    {
+      "id": "GEN-073",
+      "family": "Sandbox",
+      "name": "Building sandbox",
+      "coreLoop": "Place, snap, connect, save",
+      "algorithmCandidates": "spatial hash, support graph, placement constraints",
+      "assetBOM": "modular construction kit",
+      "acceptance": "snap accuracy, overlap, save"
+    },
+    {
+      "id": "GEN-074",
+      "family": "Sandbox",
+      "name": "God game",
+      "coreLoop": "Modify world, watch agents evolve",
+      "algorithmCandidates": "agent simulation, diffusion, resource graph",
+      "assetBOM": "terrain, inhabitants, effects",
+      "acceptance": "simulation invariants, scaling"
+    },
+    {
+      "id": "GEN-075",
+      "family": "Adventure",
+      "name": "Point and click",
+      "coreLoop": "Explore scenes, combine clues, solve",
+      "algorithmCandidates": "interaction graph, inventory, puzzle state",
+      "assetBOM": "backgrounds, props, portraits",
+      "acceptance": "all clues reachable, reset, endings"
+    },
+    {
+      "id": "GEN-076",
+      "family": "Adventure",
+      "name": "Action adventure",
+      "coreLoop": "Explore, solve, fight, progress",
+      "algorithmCandidates": "quest graph, movement, combat, puzzles",
+      "assetBOM": "characters, maps, interactables",
+      "acceptance": "objective reachability, combat, save"
+    },
+    {
+      "id": "GEN-077",
+      "family": "Adventure",
+      "name": "Exploration",
+      "coreLoop": "Discover landmarks, learn, navigate",
+      "algorithmCandidates": "landmark placement, route graph, discovery state",
+      "assetBOM": "environment, map, audio",
+      "acceptance": "wayfinding, exploration coverage, exits"
+    },
+    {
+      "id": "GEN-078",
+      "family": "Adventure",
+      "name": "Interactive story",
+      "coreLoop": "Choose, observe consequences, progress",
+      "algorithmCandidates": "branching graph, flags, storylet",
+      "assetBOM": "portraits, scenes, dialogue",
+      "acceptance": "branch integrity, ending reachability"
+    },
+    {
+      "id": "GEN-079",
+      "family": "Horror",
+      "name": "Psychological horror",
+      "coreLoop": "Explore, uncover, sustain tension",
+      "algorithmCandidates": "tension curve, encounter scheduling, audio",
+      "assetBOM": "atmospheric environments, props",
+      "acceptance": "pacing, navigation, triggers"
+    },
+    {
+      "id": "GEN-080",
+      "family": "Horror",
+      "name": "Survival horror",
+      "coreLoop": "Manage resources, evade or fight, escape",
+      "algorithmCandidates": "scarcity economy, stealth, gated graph",
+      "assetBOM": "enemies, interior kits, items",
+      "acceptance": "resource sufficiency, save, escape"
+    },
+    {
+      "id": "GEN-081",
+      "family": "Horror",
+      "name": "Stealth horror",
+      "coreLoop": "Hide, observe, evade",
+      "algorithmCandidates": "perception, LOS, noise, search FSM",
+      "assetBOM": "enemy, hiding spots, sound",
+      "acceptance": "detection consistency, escape routes"
+    },
+    {
+      "id": "GEN-082",
+      "family": "Horror",
+      "name": "Multiplayer horror",
+      "coreLoop": "Cooperate or hunt, complete objectives",
+      "algorithmCandidates": "asymmetric roles, authority, matchmaking",
+      "assetBOM": "characters, maps, effects",
+      "acceptance": "role balance, reconnect, win states"
+    },
+    {
+      "id": "GEN-083",
+      "family": "Puzzle",
+      "name": "Match 3",
+      "coreLoop": "Swap, match, cascade, score",
+      "algorithmCandidates": "flood fill, board scan, dead board detection",
+      "assetBOM": "gem sprites, board, effects",
+      "acceptance": "legal swaps, cascades terminate, solvability"
+    },
+    {
+      "id": "GEN-084",
+      "family": "Puzzle",
+      "name": "Sliding puzzle",
+      "coreLoop": "Slide tiles, reach target",
+      "algorithmCandidates": "parity, A*/IDA*, heuristic",
+      "assetBOM": "tile sprites, board",
+      "acceptance": "solvable permutations, legal moves"
+    },
+    {
+      "id": "GEN-085",
+      "family": "Puzzle",
+      "name": "Sokoban",
+      "coreLoop": "Push crates to goals",
+      "algorithmCandidates": "reverse search, deadlock, IDA*",
+      "assetBOM": "grid tiles, crate, player",
+      "acceptance": "solvability, undo, deadlock"
+    },
+    {
+      "id": "GEN-086",
+      "family": "Puzzle",
+      "name": "Logic puzzle",
+      "coreLoop": "Deduce rules, select solution",
+      "algorithmCandidates": "constraint propagation, SAT, backtracking",
+      "assetBOM": "symbols, UI, board",
+      "acceptance": "unique/allowed solutions, feedback"
+    },
+    {
+      "id": "GEN-087",
+      "family": "Puzzle",
+      "name": "Physics puzzle",
+      "coreLoop": "Manipulate objects to reach goal",
+      "algorithmCandidates": "rigidbody, constraint, trajectory",
+      "assetBOM": "props, mechanisms, levels",
+      "acceptance": "solution, reset, stable physics"
+    },
+    {
+      "id": "GEN-088",
+      "family": "Puzzle",
+      "name": "Escape room",
+      "coreLoop": "Find clues, unlock, escape",
+      "algorithmCandidates": "dependency graph, state search",
+      "assetBOM": "room, props, locks",
+      "acceptance": "clue reachability, no circular lock"
+    },
+    {
+      "id": "GEN-089",
+      "family": "Puzzle",
+      "name": "Word puzzle",
+      "coreLoop": "Form words, solve challenges",
+      "algorithmCandidates": "trie, graph search, lexicon filtering",
+      "assetBOM": "letters, typography, UI",
+      "acceptance": "dictionary rights, locale, valid words"
+    },
+    {
+      "id": "GEN-090",
+      "family": "Puzzle",
+      "name": "Nonogram",
+      "coreLoop": "Infer grid from clues",
+      "algorithmCandidates": "line propagation, backtracking",
+      "assetBOM": "grid, markers, UI",
+      "acceptance": "uniqueness, undo, clue consistency"
+    },
+    {
+      "id": "GEN-091",
+      "family": "Puzzle",
+      "name": "Sudoku",
+      "coreLoop": "Fill grid under constraints",
+      "algorithmCandidates": "exact cover, constraint search",
+      "assetBOM": "board, numbers, UI",
+      "acceptance": "valid unique puzzles, notes, undo"
+    },
+    {
+      "id": "GEN-092",
+      "family": "Fighting",
+      "name": "2D fighter",
+      "coreLoop": "Space, attack, defend, win rounds",
+      "algorithmCandidates": "frame data, hitbox, cancel graph, rollback",
+      "assetBOM": "fighters, arenas, VFX",
+      "acceptance": "frame windows, combo legality, round reset"
+    },
+    {
+      "id": "GEN-093",
+      "family": "Fighting",
+      "name": "3D fighter",
+      "coreLoop": "Move in arena, attack, defend",
+      "algorithmCandidates": "3D targeting, frame data, collision",
+      "assetBOM": "rigs, arenas, effects",
+      "acceptance": "orientation, sidestep, hit detection"
+    },
+    {
+      "id": "GEN-094",
+      "family": "Fighting",
+      "name": "Arena fighter",
+      "coreLoop": "Navigate, target, use moves",
+      "algorithmCandidates": "lock-on, movement, cooldown",
+      "assetBOM": "fighters, arenas, HUD",
+      "acceptance": "camera, target swap, match results"
+    },
+    {
+      "id": "GEN-095",
+      "family": "Fighting",
+      "name": "Platform fighter",
+      "coreLoop": "Jump, knockback, recover",
+      "algorithmCandidates": "knockback, blast zones, platform controller",
+      "assetBOM": "fighters, platforms, effects",
+      "acceptance": "stocks, recovery, stage hazards"
+    },
+    {
+      "id": "GEN-096",
+      "family": "Sports",
+      "name": "Football",
+      "coreLoop": "Pass, dribble, shoot, defend",
+      "algorithmCandidates": "formation, interception, ball physics",
+      "assetBOM": "players, pitch, ball, HUD",
+      "acceptance": "scoring, rule state, possession"
+    },
+    {
+      "id": "GEN-097",
+      "family": "Sports",
+      "name": "Basketball",
+      "coreLoop": "Pass, shoot, defend, score",
+      "algorithmCandidates": "ballistic trajectory, team AI, possession FSM",
+      "assetBOM": "players, court, ball",
+      "acceptance": "shot clock, scoring, out of bounds"
+    },
+    {
+      "id": "GEN-098",
+      "family": "Sports",
+      "name": "Tennis",
+      "coreLoop": "Serve, rally, win points",
+      "algorithmCandidates": "ball bounce, interception, scoring FSM",
+      "assetBOM": "players, court, rackets",
+      "acceptance": "serve, faults, point rules"
+    },
+    {
+      "id": "GEN-099",
+      "family": "Sports",
+      "name": "Golf",
+      "coreLoop": "Aim, strike, reach hole",
+      "algorithmCandidates": "ballistic, rolling friction, wind",
+      "assetBOM": "course, clubs, ball",
+      "acceptance": "stroke count, terrain, cup detection"
+    },
+    {
+      "id": "GEN-100",
+      "family": "Sports",
+      "name": "Bowling",
+      "coreLoop": "Aim, release, score",
+      "algorithmCandidates": "rigidbody collision, scoring state",
+      "assetBOM": "lane, pins, ball",
+      "acceptance": "pin count, frame rules, spare/strike"
+    },
+    {
+      "id": "GEN-101",
+      "family": "Sports",
+      "name": "Boxing",
+      "coreLoop": "Move, strike, guard",
+      "algorithmCandidates": "hit windows, stamina, scoring",
+      "assetBOM": "fighters, ring, audio",
+      "acceptance": "rounds, knockdown, recovery"
+    },
+    {
+      "id": "GEN-102",
+      "family": "Sports",
+      "name": "Billiards",
+      "coreLoop": "Aim, strike, pocket",
+      "algorithmCandidates": "collision impulse, spin, rules FSM",
+      "assetBOM": "table, balls, cue",
+      "acceptance": "legal shots, pockets, fouls"
+    },
+    {
+      "id": "GEN-103",
+      "family": "Sports",
+      "name": "Skateboarding",
+      "coreLoop": "Move, trick, land, score",
+      "algorithmCandidates": "surface contact, angular motion, combo",
+      "assetBOM": "skater, boards, park",
+      "acceptance": "landing, grind, scoring"
+    },
+    {
+      "id": "GEN-104",
+      "family": "Roguelike",
+      "name": "Traditional roguelike",
+      "coreLoop": "Explore turns, fight, die, restart",
+      "algorithmCandidates": "grid FOV, dungeon generation, turn state",
+      "assetBOM": "tiles, sprites, items",
+      "acceptance": "seed solvability, turn order, permadeath"
+    },
+    {
+      "id": "GEN-105",
+      "family": "Roguelike",
+      "name": "Roguelite",
+      "coreLoop": "Fight, choose upgrades, repeat runs",
+      "algorithmCandidates": "procedural graph, weighted choices, meta progression",
+      "assetBOM": "biomes, enemies, upgrades",
+      "acceptance": "run loop, upgrade effects, saved progress"
+    },
+    {
+      "id": "GEN-106",
+      "family": "Roguelike",
+      "name": "Deckbuilding roguelike",
+      "coreLoop": "Draw, play, choose rewards, repeat",
+      "algorithmCandidates": "deck shuffle, encounter graph, state solver",
+      "assetBOM": "cards, enemies, UI",
+      "acceptance": "card legality, draw/exhaust, encounter reach"
+    },
+    {
+      "id": "GEN-107",
+      "family": "Roguelike",
+      "name": "Bullet heaven",
+      "coreLoop": "Move, survive waves, choose upgrades",
+      "algorithmCandidates": "pooling, spatial query, spawn schedule",
+      "assetBOM": "enemies, projectiles, VFX",
+      "acceptance": "performance under swarm, timer, upgrade rules"
+    },
+    {
+      "id": "GEN-108",
+      "family": "Card-board",
+      "name": "Trading card game",
+      "coreLoop": "Build deck, play turns, win",
+      "algorithmCandidates": "rules engine, legal actions, seeded shuffle",
+      "assetBOM": "card art, board, UI",
+      "acceptance": "rule oracle, deck limits, hidden info"
+    },
+    {
+      "id": "GEN-109",
+      "family": "Card-board",
+      "name": "Deckbuilder",
+      "coreLoop": "Acquire cards, build synergies, win",
+      "algorithmCandidates": "draw/discard state, cost economy",
+      "assetBOM": "cards, UI, opponents",
+      "acceptance": "deck cycle, legal play, economy"
+    },
+    {
+      "id": "GEN-110",
+      "family": "Card-board",
+      "name": "Chess",
+      "coreLoop": "Select legal moves, checkmate",
+      "algorithmCandidates": "minimax, alpha-beta, Zobrist",
+      "assetBOM": "board, pieces, UI",
+      "acceptance": "perft, castling, en passant, draw"
+    },
+    {
+      "id": "GEN-111",
+      "family": "Card-board",
+      "name": "Checkers",
+      "coreLoop": "Move, capture, win",
+      "algorithmCandidates": "minimax, forced-capture rules",
+      "assetBOM": "board, pieces",
+      "acceptance": "legal capture, promotion, endgame"
+    },
+    {
+      "id": "GEN-112",
+      "family": "Card-board",
+      "name": "Tactical board game",
+      "coreLoop": "Place and move pieces, score",
+      "algorithmCandidates": "grid graph, turn state, scoring",
+      "assetBOM": "board, tokens, UI",
+      "acceptance": "legal moves, scoring, victory"
+    },
+    {
+      "id": "GEN-113",
+      "family": "Casual",
+      "name": "Hypercasual",
+      "coreLoop": "Learn one action, repeat, score",
+      "algorithmCandidates": "simple state, procedural variation",
+      "assetBOM": "minimal art, feedback",
+      "acceptance": "first action, restart, score"
+    },
+    {
+      "id": "GEN-114",
+      "family": "Casual",
+      "name": "Hybrid casual",
+      "coreLoop": "Play short rounds, upgrade, return",
+      "algorithmCandidates": "core loop, progression, economy",
+      "assetBOM": "levels, upgrades, UI",
+      "acceptance": "loop clarity, save, economy"
+    },
+    {
+      "id": "GEN-115",
+      "family": "Casual",
+      "name": "Idle",
+      "coreLoop": "Accumulate, upgrade, automate",
+      "algorithmCandidates": "rate integration, offline time bounds",
+      "assetBOM": "icons, panels, effects",
+      "acceptance": "offline progress, overflow, clock changes"
+    },
+    {
+      "id": "GEN-116",
+      "family": "Casual",
+      "name": "Incremental",
+      "coreLoop": "Produce, reinvest, scale",
+      "algorithmCandidates": "growth curves, big number arithmetic",
+      "assetBOM": "UI, upgrade icons",
+      "acceptance": "numeric stability, progression, save"
+    },
+    {
+      "id": "GEN-117",
+      "family": "Casual",
+      "name": "Clicker",
+      "coreLoop": "Click, gain, upgrade",
+      "algorithmCandidates": "event counters, rate limiting",
+      "assetBOM": "icons, feedback, UI",
+      "acceptance": "click and automation, persistence"
+    },
+    {
+      "id": "GEN-118",
+      "family": "Casual",
+      "name": "Endless runner",
+      "coreLoop": "Move, dodge, collect, repeat",
+      "algorithmCandidates": "chunk generator, object pool, reachability",
+      "assetBOM": "track chunks, obstacles, character",
+      "acceptance": "reachable lanes, difficulty, long run"
+    },
+    {
+      "id": "GEN-119",
+      "family": "Rhythm",
+      "name": "Rhythm action",
+      "coreLoop": "Hit beat inputs, score combos",
+      "algorithmCandidates": "DSP clock, timing windows, input calibration",
+      "assetBOM": "licensed music, charts, effects",
+      "acceptance": "latency, sync, accuracy, score"
+    },
+    {
+      "id": "GEN-120",
+      "family": "Rhythm",
+      "name": "Music game",
+      "coreLoop": "Perform notes, finish song",
+      "algorithmCandidates": "beat map, timing, score state",
+      "assetBOM": "music, notes, UI",
+      "acceptance": "pause/resume sync, chart legality"
+    },
+    {
+      "id": "GEN-121",
+      "family": "Rhythm",
+      "name": "Dance game",
+      "coreLoop": "Follow motion patterns, score",
+      "algorithmCandidates": "pose or input scoring, timing",
+      "assetBOM": "avatar, tracks, choreography",
+      "acceptance": "device accuracy, timing, accessibility"
+    },
+    {
+      "id": "GEN-122",
+      "family": "Stealth",
+      "name": "Tactical stealth",
+      "coreLoop": "Observe, infiltrate, avoid detection",
+      "algorithmCandidates": "LOS, noise propagation, patrol FSM",
+      "assetBOM": "guards, facility, hiding spots",
+      "acceptance": "detection and recovery, path reach"
+    },
+    {
+      "id": "GEN-123",
+      "family": "Stealth",
+      "name": "Social stealth",
+      "coreLoop": "Blend in, disguise, complete objectives",
+      "algorithmCandidates": "suspicion state, crowd behavior",
+      "assetBOM": "crowds, costumes, environment",
+      "acceptance": "suspicion consistency, disguise rules"
+    },
+    {
+      "id": "GEN-124",
+      "family": "Stealth",
+      "name": "Immersive sim",
+      "coreLoop": "Use systemic tools, solve objectives",
+      "algorithmCandidates": "interaction graph, physics, AI, state model",
+      "assetBOM": "modular spaces, tools, NPCs",
+      "acceptance": "multiple solution paths, emergent softlocks"
+    },
+    {
+      "id": "GEN-125",
+      "family": "Narrative",
+      "name": "Visual novel",
+      "coreLoop": "Read, choose, reach ending",
+      "algorithmCandidates": "dialogue graph, flags, save",
+      "assetBOM": "portraits, backgrounds, music",
+      "acceptance": "branch and save consistency"
+    },
+    {
+      "id": "GEN-126",
+      "family": "Narrative",
+      "name": "Interactive fiction",
+      "coreLoop": "Read, choose, explore state",
+      "algorithmCandidates": "parser or choice graph, state flags",
+      "assetBOM": "text, UI, audio",
+      "acceptance": "all valid choices, state recovery"
+    },
+    {
+      "id": "GEN-127",
+      "family": "Narrative",
+      "name": "Detective",
+      "coreLoop": "Gather clues, infer, accuse",
+      "algorithmCandidates": "clue DAG, hypothesis constraints",
+      "assetBOM": "clues, scenes, portraits",
+      "acceptance": "evidence sufficiency, contradictory solutions"
+    },
+    {
+      "id": "GEN-128",
+      "family": "Party",
+      "name": "Local co-op",
+      "coreLoop": "Coordinate, finish shared goal",
+      "algorithmCandidates": "multi input, shared camera, team state",
+      "assetBOM": "characters, arenas, UI",
+      "acceptance": "join/leave, camera, team victory"
+    },
+    {
+      "id": "GEN-129",
+      "family": "Party",
+      "name": "Social deduction",
+      "coreLoop": "Gather info, vote, survive",
+      "algorithmCandidates": "hidden roles, voting FSM, authority",
+      "assetBOM": "avatars, rooms, UI",
+      "acceptance": "role privacy, voting ties, reconnect"
+    },
+    {
+      "id": "GEN-130",
+      "family": "Party",
+      "name": "Mini-game collection",
+      "coreLoop": "Rotate short games, score",
+      "algorithmCandidates": "mode registry, score aggregation",
+      "assetBOM": "varied assets, UI",
+      "acceptance": "transition, scoring, input reset"
+    },
+    {
+      "id": "GEN-131",
+      "family": "Educational",
+      "name": "Serious game",
+      "coreLoop": "Practice, receive feedback, improve",
+      "algorithmCandidates": "learning objectives, adaptive difficulty",
+      "assetBOM": "licensed content, accessible UI",
+      "acceptance": "expert validation, learning assessment"
+    },
+    {
+      "id": "GEN-132",
+      "family": "Educational",
+      "name": "Training simulation",
+      "coreLoop": "Perform tasks in scenarios",
+      "algorithmCandidates": "procedure graph, feedback, telemetry",
+      "assetBOM": "domain assets, simulation controls",
+      "acceptance": "domain validation, task sequence, recovery"
+    },
+    {
+      "id": "GEN-133",
+      "family": "Educational",
+      "name": "Educational puzzle",
+      "coreLoop": "Solve concept tasks, learn",
+      "algorithmCandidates": "constraint solver, hint policy",
+      "assetBOM": "symbols, UI, instructional assets",
+      "acceptance": "correctness, hint progression, accessibility"
+    },
+    {
+      "id": "GEN-134",
+      "family": "XR",
+      "name": "VR interaction",
+      "coreLoop": "Navigate and interact comfortably",
+      "algorithmCandidates": "tracked poses, grab, teleport, spatial UI",
+      "assetBOM": "VR objects, world, hands",
+      "acceptance": "actual headset, comfort, frame timing"
+    },
+    {
+      "id": "GEN-135",
+      "family": "XR",
+      "name": "AR experience",
+      "coreLoop": "Scan, anchor, interact",
+      "algorithmCandidates": "plane detection, tracking, anchor state",
+      "assetBOM": "AR models, UI",
+      "acceptance": "actual device, tracking loss, scale"
+    },
+    {
+      "id": "GEN-136",
+      "family": "XR",
+      "name": "Mixed reality",
+      "coreLoop": "Interact with virtual and physical context",
+      "algorithmCandidates": "spatial mapping, occlusion, anchors",
+      "assetBOM": "3D assets, spatial controls",
+      "acceptance": "boundary, tracking, comfort"
+    },
+    {
+      "id": "GEN-137",
+      "family": "Online",
+      "name": "Persistent sandbox",
+      "coreLoop": "Build and trade in shared world",
+      "algorithmCandidates": "authority, persistence, streaming",
+      "assetBOM": "world assets, avatars, tools",
+      "acceptance": "concurrent edits, durability, scale"
+    },
+    {
+      "id": "GEN-138",
+      "family": "Online",
+      "name": "Social world",
+      "coreLoop": "Meet, chat, customize",
+      "algorithmCandidates": "presence, interest, moderation",
+      "assetBOM": "avatars, hubs, UI",
+      "acceptance": "privacy, reconnect, moderation flow"
+    },
+    {
+      "id": "GEN-139",
+      "family": "Automation",
+      "name": "Programming game",
+      "coreLoop": "Write commands, simulate, solve",
+      "algorithmCandidates": "interpreter, sandbox, task graph",
+      "assetBOM": "code UI, bots, worlds",
+      "acceptance": "termination, sandbox, solution validity"
+    },
+    {
+      "id": "GEN-140",
+      "family": "Automation",
+      "name": "Engineering puzzle",
+      "coreLoop": "Design machine, simulate, optimize",
+      "algorithmCandidates": "graph, physics, constraints",
+      "assetBOM": "components, tools, UI",
+      "acceptance": "physical constraints, solution, reset"
+    }
+  ]
+}

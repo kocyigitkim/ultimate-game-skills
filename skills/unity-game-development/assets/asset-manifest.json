@@ -1,0 +1,42 @@
+{
+  "assets": [
+    {
+      "id": "ASSET-001",
+      "requirementIds": [],
+      "category": "",
+      "description": "",
+      "sourceType": "",
+      "sourceUrl": "",
+      "author": "",
+      "license": "",
+      "rightsVerified": false,
+      "attribution": "",
+      "provider": "",
+      "providerTaskId": "",
+      "cost": null,
+      "generationPrompt": "",
+      "sha256": "",
+      "rawPath": "",
+      "unityPath": "",
+      "constraints": {},
+      "validation": {},
+      "evidenceIds": [],
+      "status": "NOT_RUN",
+      "candidateIds": [],
+      "selectedCandidateId": null,
+      "variantOf": null,
+      "licenseEvidencePath": null,
+      "rights": {
+        "runtime": "NOT_RUN",
+        "modification": "NOT_RUN",
+        "sourceDistribution": "NOT_RUN",
+        "redistribution": "NOT_RUN",
+        "aiInput": "NOT_RUN"
+      },
+      "artifactHashes": {},
+      "importSettings": {},
+      "generationTaskIds": [],
+      "rejectedReasons": []
+    }
+  ]
+}

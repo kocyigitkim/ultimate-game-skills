@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "project": "",
+  "engine": "Unity",
+  "unityVersion": "",
+  "profile": "",
+  "targetPlatforms": [],
+  "stage": "00",
+  "status": "NOT_RUN",
+  "gitCommit": "",
+  "workingTreeHash": "",
+  "budget": {
+    "currency": "",
+    "approvedMaximum": 0,
+    "spent": 0,
+    "pending": 0
+  },
+  "assumptions": [],
+  "completedStages": [],
+  "pendingTasks": [],
+  "blockers": [],
+  "nextTask": null
+}

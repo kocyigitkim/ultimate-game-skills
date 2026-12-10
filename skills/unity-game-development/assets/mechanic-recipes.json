@@ -1,0 +1,1785 @@
+{
+  "version": "2.0.0-alpha.2",
+  "count": 167,
+  "records": [
+    {
+      "id": "MEC-001",
+      "family": "Movement",
+      "name": "Ground locomotion",
+      "implementation": "Input projection; acceleration limit; capsule sweep/slide or Rigidbody; separate visual rotation",
+      "verification": "Analog/cardinal/diagonal speeds, slopes, steps, fixed tick and frame rates; no penetration",
+      "algorithmDomains": [
+        "movement",
+        "advanced-movement"
+      ]
+    },
+    {
+      "id": "MEC-002",
+      "family": "Movement",
+      "name": "Sprint",
+      "implementation": "State permission; speed/acceleration multiplier; stamina drain only during allowed movement",
+      "verification": "Start/stop, depleted stamina, blocked states, controller transitions",
+      "algorithmDomains": [
+        "movement",
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-003",
+      "family": "Movement",
+      "name": "Crouch and crawl",
+      "implementation": "Adjust capsule height and center; overlap query before standing; preserve feet",
+      "verification": "Low ceilings, collision and transitions, camera height",
+      "algorithmDomains": [
+        "movement",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-004",
+      "family": "Movement",
+      "name": "Jump",
+      "implementation": "Ground probe; initial vertical velocity from target apex; gravity; buffered input/coyote time if desired",
+      "verification": "Measure apex, reach, air time, ledges, double activation, frame rates",
+      "algorithmDomains": [
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-005",
+      "family": "Movement",
+      "name": "Double jump",
+      "implementation": "Airborne jump count; reset on confirmed landing; explicit velocity rule",
+      "verification": "No extra jump from wall contact, reset, apex, input buffer",
+      "algorithmDomains": [
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-006",
+      "family": "Movement",
+      "name": "Dash and dodge",
+      "implementation": "Bounded state duration; sweep movement; cooldown; optional invulnerability windows",
+      "verification": "Collision at high speed, cooldown, interruption, recovery, allowed immunity",
+      "algorithmDomains": [
+        "advanced-movement",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-007",
+      "family": "Movement",
+      "name": "Slide",
+      "implementation": "Grounded entry; velocity tangent, friction and timed/conditioned exit",
+      "verification": "Slope, obstacle, low clearance, standing overlap, speed bounds",
+      "algorithmDomains": [
+        "advanced-movement"
+      ]
+    },
+    {
+      "id": "MEC-008",
+      "family": "Movement",
+      "name": "Climb and ladder",
+      "implementation": "Detect climbable surface; constrain motion to surface frame; safe dismount anchors",
+      "verification": "Top/bottom entry, falling, blocker, moving surface",
+      "algorithmDomains": [
+        "advanced-movement",
+        "animation"
+      ]
+    },
+    {
+      "id": "MEC-009",
+      "family": "Movement",
+      "name": "Vault and mantle",
+      "implementation": "Forward obstacle query and clear landing capsule; animation warp to anchor",
+      "verification": "Low/high ledges, obstructed top, moving object, invalid exit",
+      "algorithmDomains": [
+        "advanced-movement",
+        "animation"
+      ]
+    },
+    {
+      "id": "MEC-010",
+      "family": "Movement",
+      "name": "Wall run",
+      "implementation": "Side capsule query; tangent projection; bounded gravity; explicit exit and cooldown",
+      "verification": "Corners, wall ends, wall slope, jump, contact loss, frame rate",
+      "algorithmDomains": [
+        "advanced-movement"
+      ]
+    },
+    {
+      "id": "MEC-011",
+      "family": "Movement",
+      "name": "Grapple",
+      "implementation": "Raycast valid anchor; spring or length constraint; bounded reel and detach",
+      "verification": "Anchor loss, obstruction, swing, max stretch, reset",
+      "algorithmDomains": [
+        "physics",
+        "advanced-movement"
+      ]
+    },
+    {
+      "id": "MEC-012",
+      "family": "Movement",
+      "name": "Swimming",
+      "implementation": "Volume detection; buoyancy and drag; surface and submerged states",
+      "verification": "Water entry/exit, breath rules, shallow water, current",
+      "algorithmDomains": [
+        "physics",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-013",
+      "family": "Movement",
+      "name": "Flying",
+      "implementation": "Quaternion attitude; thrust or arcade velocity; steering damping",
+      "verification": "Banking, vertical input, stall only if designed, collision, camera",
+      "algorithmDomains": [
+        "movement",
+        "vehicles"
+      ]
+    },
+    {
+      "id": "MEC-014",
+      "family": "Movement",
+      "name": "Moving platforms",
+      "implementation": "Track platform-local contact and delta transform; relative velocity policy",
+      "verification": "Translation/rotation, jump inherit velocity, despawn, multiple contacts",
+      "algorithmDomains": [
+        "movement",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-015",
+      "family": "Movement",
+      "name": "Teleport",
+      "implementation": "Validate destination and occupancy, then atomic position change",
+      "verification": "Blocked destination, edge, cooldown, network authority",
+      "algorithmDomains": [
+        "movement",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-016",
+      "family": "Camera",
+      "name": "First person",
+      "implementation": "Separate yaw/pitch; clamp pitch; sensitivity; optional headbob",
+      "verification": "No camera clipping, mouse/controller, reset, motion settings",
+      "algorithmDomains": [
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-017",
+      "family": "Camera",
+      "name": "Third person",
+      "implementation": "Orbit target with collision probe; damp movement and use lookahead",
+      "verification": "Walls, tight spaces, aim alignment, target changes",
+      "algorithmDomains": [
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-018",
+      "family": "Camera",
+      "name": "Top down / isometric",
+      "implementation": "Orthographic or perspective framing; screen-to-world projection",
+      "verification": "Input mapping, cursor picking, zoom, world bounds",
+      "algorithmDomains": [
+        "movement",
+        "ui-ux"
+      ]
+    },
+    {
+      "id": "MEC-019",
+      "family": "Camera",
+      "name": "Split screen",
+      "implementation": "Per-player cameras and UI; shared input ownership; viewport layouts",
+      "verification": "Join/leave, aspect ratios, focus, performance",
+      "algorithmDomains": [
+        "movement",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-020",
+      "family": "Camera",
+      "name": "Cinematic",
+      "implementation": "Spline or Timeline tracks; blend; event state; skip recovery",
+      "verification": "Skip at each phase, scene transition, camera handoff",
+      "algorithmDomains": [
+        "animation",
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-021",
+      "family": "Combat",
+      "name": "Melee hit",
+      "implementation": "Animation timing or explicit hit window; overlap sweep; unique hit IDs",
+      "verification": "Hit once per swing, range, cancel, obstacle, timing",
+      "algorithmDomains": [
+        "combat-interaction",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-022",
+      "family": "Combat",
+      "name": "Hitscan",
+      "implementation": "Raycast layers from validated aim; server validate if networked",
+      "verification": "Aim versus muzzle obstruction, friendly fire policy, target, latency",
+      "algorithmDomains": [
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-023",
+      "family": "Combat",
+      "name": "Projectile",
+      "implementation": "Velocity integration; swept collision or CCD; time/range limit",
+      "verification": "Tunneling, lifetime, impact, pooling reset, gravity",
+      "algorithmDomains": [
+        "physics",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-024",
+      "family": "Combat",
+      "name": "Combo",
+      "implementation": "Input buffer; graph of allowed transitions and cancel windows",
+      "verification": "All legal transitions, illegal inputs, resets, interruption",
+      "algorithmDomains": [
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-025",
+      "family": "Combat",
+      "name": "Block and parry",
+      "implementation": "Facing cone; guard and timed parry states; consume resource if defined",
+      "verification": "Angle, hit timing, guard break, repeated hits",
+      "algorithmDomains": [
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-026",
+      "family": "Combat",
+      "name": "Lock-on",
+      "implementation": "Candidate cone/distance/LOS; target scoring; hysteresis",
+      "verification": "Occluded target, target destruction, swap, camera",
+      "algorithmDomains": [
+        "combat-interaction",
+        "navigation-ai"
+      ]
+    },
+    {
+      "id": "MEC-027",
+      "family": "Combat",
+      "name": "Health and damage",
+      "implementation": "Explicit damage event; resistance order; clamp; one-shot death state",
+      "verification": "Zero, overflow, simultaneous events, invulnerability, death/revive",
+      "algorithmDomains": [
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-028",
+      "family": "Combat",
+      "name": "Status effects",
+      "implementation": "Duration, stacking and expiration policy; deterministic order",
+      "verification": "Refresh, duplicate, immunity, dispel, save",
+      "algorithmDomains": [
+        "combat-interaction",
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-029",
+      "family": "Combat",
+      "name": "Area of effect",
+      "implementation": "Overlap query; dedup collider owners; falloff; budget",
+      "verification": "Multiple colliders, edge range, friendly rules, pooled effects",
+      "algorithmDomains": [
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-030",
+      "family": "Combat",
+      "name": "Boss phases",
+      "implementation": "HFSM with health/time/objective transitions and telegraphs",
+      "verification": "All phases reachable, reset, transitions on simultaneous damage",
+      "algorithmDomains": [
+        "navigation-ai",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-031",
+      "family": "Combat",
+      "name": "Stealth takedown",
+      "implementation": "Validate proximity, facing, awareness and safe interaction state",
+      "verification": "Interrupt, moving targets, co-op authority, failed precondition",
+      "algorithmDomains": [
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-032",
+      "family": "Interaction",
+      "name": "Pickup and use",
+      "implementation": "Layer/mask query; priority and distance; reserve/commit item",
+      "verification": "Full inventory, duplicate pickup, disabled object, network retry",
+      "algorithmDomains": [
+        "combat-interaction",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-033",
+      "family": "Interaction",
+      "name": "Grab and throw",
+      "implementation": "Attach point or joint; collision policy; throw velocity from tracked motion",
+      "verification": "Mass bounds, release, blocked hands, collisions",
+      "algorithmDomains": [
+        "physics",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-034",
+      "family": "Interaction",
+      "name": "Push and pull",
+      "implementation": "Constraint/joint or controlled velocity; friction and collision checks",
+      "verification": "Obstacle, slope, release, player overlap",
+      "algorithmDomains": [
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-035",
+      "family": "Interaction",
+      "name": "Doors and locks",
+      "implementation": "Explicit open/closed/locked state; key rule; collision sync",
+      "verification": "Blocked door, concurrent trigger, saved state, key consumption",
+      "algorithmDomains": [
+        "level-design",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-036",
+      "family": "Interaction",
+      "name": "Switches and triggers",
+      "implementation": "Trigger state; debounce; dependency graph",
+      "verification": "Enter/exit, multiple actors, reset, repeated events",
+      "algorithmDomains": [
+        "level-design",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-037",
+      "family": "Interaction",
+      "name": "Dialogue",
+      "implementation": "Node graph with conditions and effects; transaction on choice",
+      "verification": "Missing nodes, loops, all required branches, save and skip",
+      "algorithmDomains": [
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-038",
+      "family": "Inventory",
+      "name": "Slot and stack inventory",
+      "implementation": "Stable item IDs; capacities; atomic transfer; stack rules",
+      "verification": "Conservation, full bag, split/merge, duplicates",
+      "algorithmDomains": [
+        "progression-balance",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-039",
+      "family": "Inventory",
+      "name": "Grid inventory",
+      "implementation": "Occupancy bitset or grid; rotated shape fit; atomic placement",
+      "verification": "Collision, rotation, out of bounds, moving occupied item",
+      "algorithmDomains": [
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-040",
+      "family": "Inventory",
+      "name": "Equipment",
+      "implementation": "Slot compatibility; unique ownership; recompute derived stats",
+      "verification": "Swap, unequip, invalid item, modifiers removed correctly",
+      "algorithmDomains": [
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-041",
+      "family": "Inventory",
+      "name": "Crafting",
+      "implementation": "Recipe DAG; validate all inputs before atomic consumption/output",
+      "verification": "Insufficient inputs, capacity, cycles, no duplication",
+      "algorithmDomains": [
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-042",
+      "family": "Inventory",
+      "name": "Loot",
+      "implementation": "Weighted sampling; rarity restrictions; seeded RNG",
+      "verification": "Distribution test, bounds, duplicate rules, persistence",
+      "algorithmDomains": [
+        "progression-balance",
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-043",
+      "family": "Inventory",
+      "name": "Durability",
+      "implementation": "Clamp wear; apply repair/break state; preserve identity",
+      "verification": "Zero, repair, repeated use, save",
+      "algorithmDomains": [
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-044",
+      "family": "Progression",
+      "name": "Experience and levels",
+      "implementation": "Monotonic threshold table; multi-level rewards; idempotent unlock",
+      "verification": "Boundary, large XP, max level, save/reload",
+      "algorithmDomains": [
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-045",
+      "family": "Progression",
+      "name": "Skill tree",
+      "implementation": "DAG prerequisites; validate cost and eligibility transactionally",
+      "verification": "Cycles, missing prerequisite, refund, no double reward",
+      "algorithmDomains": [
+        "progression-balance",
+        "level-design"
+      ]
+    },
+    {
+      "id": "MEC-046",
+      "family": "Progression",
+      "name": "Achievements",
+      "implementation": "Event-driven counters; monotonic/idempotent awards",
+      "verification": "Repeated events, migration, offline progress",
+      "algorithmDomains": [
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-047",
+      "family": "Progression",
+      "name": "Quest",
+      "implementation": "State machine with prerequisites and atomic rewards",
+      "verification": "Reachability, retries, objective order, rewards once",
+      "algorithmDomains": [
+        "level-design",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-048",
+      "family": "Progression",
+      "name": "Checkpoints",
+      "implementation": "Versioned snapshot and spawn validity",
+      "verification": "Death, invalid saved state, scene mismatch, restore",
+      "algorithmDomains": [
+        "network-save",
+        "level-design"
+      ]
+    },
+    {
+      "id": "MEC-049",
+      "family": "Economy",
+      "name": "Currency and shop",
+      "implementation": "Integer/fixed precision units; transaction; validate before commit",
+      "verification": "No negative balance, double purchase, refunds, race conditions",
+      "algorithmDomains": [
+        "progression-balance",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-050",
+      "family": "Economy",
+      "name": "Trading",
+      "implementation": "Offer escrow or server transaction; bilateral validation",
+      "verification": "Cancel, duplicate, concurrent offer, disconnect",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-051",
+      "family": "Economy",
+      "name": "Resource production",
+      "implementation": "Discrete-event or tick integration; recipe flow network",
+      "verification": "Input/output conservation, capacity, bottlenecks, offline bounds",
+      "algorithmDomains": [
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-052",
+      "family": "Economy",
+      "name": "Dynamic pricing",
+      "implementation": "Bounded supply/demand response; damping; explicit price floor",
+      "verification": "Extreme demand, oscillation, exploit, long-run simulation",
+      "algorithmDomains": [
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-053",
+      "family": "Economy",
+      "name": "Idle income",
+      "implementation": "Integrate production rate over bounded elapsed time; monotonic/verified clock",
+      "verification": "Clock rollback, overflow, max offline interval",
+      "algorithmDomains": [
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-054",
+      "family": "Construction",
+      "name": "Grid placement",
+      "implementation": "World-to-grid snap; occupancy; support and access check",
+      "verification": "Rotations, bounds, blocked path, invalid support",
+      "algorithmDomains": [
+        "level-design",
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-055",
+      "family": "Construction",
+      "name": "Free placement",
+      "implementation": "Raycast surface; oriented bounds overlap; slope/support rules",
+      "verification": "Clipping, terrain, rotation, persistence",
+      "algorithmDomains": [
+        "physics",
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-056",
+      "family": "Construction",
+      "name": "Structural support",
+      "implementation": "Connectivity graph or load approximation; update on change",
+      "verification": "Disconnected parts, cycles, collapse budget",
+      "algorithmDomains": [
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-057",
+      "family": "Construction",
+      "name": "Destruction",
+      "implementation": "Prefracture or runtime partition; constraints and debris limits",
+      "verification": "Fragment count, collision, pooling, performance",
+      "algorithmDomains": [
+        "world-simulation",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-058",
+      "family": "World",
+      "name": "Chunk streaming",
+      "implementation": "Spatial index; async load/unload with hysteresis and state save",
+      "verification": "Seams, travel speed, cancellation, memory, revisit",
+      "algorithmDomains": [
+        "world-terrain",
+        "world-simulation"
+      ]
+    },
+    {
+      "id": "MEC-059",
+      "family": "World",
+      "name": "Terrain generation",
+      "implementation": "Seeded noise, erosion, biome and height constraints",
+      "verification": "Deterministic seed, boundaries, slope and reachability",
+      "algorithmDomains": [
+        "world-terrain"
+      ]
+    },
+    {
+      "id": "MEC-060",
+      "family": "World",
+      "name": "Voxel editing",
+      "implementation": "Chunk data; dirty-region remesh; save deltas",
+      "verification": "Boundary edits, collision rebuild, save, memory",
+      "algorithmDomains": [
+        "world-terrain",
+        "world-simulation"
+      ]
+    },
+    {
+      "id": "MEC-061",
+      "family": "World",
+      "name": "Weather",
+      "implementation": "Seeded state machine; interpolate transitions; influence surfaces/audio",
+      "verification": "Transitions, save, performance, gameplay effect",
+      "algorithmDomains": [
+        "world-simulation"
+      ]
+    },
+    {
+      "id": "MEC-062",
+      "family": "World",
+      "name": "Day/night",
+      "implementation": "Clock and cyclical sun/ambient; schedule events",
+      "verification": "Wraparound, pause, save, consistent lighting",
+      "algorithmDomains": [
+        "world-simulation"
+      ]
+    },
+    {
+      "id": "MEC-063",
+      "family": "World",
+      "name": "Procedural dungeon",
+      "implementation": "Room graph; generator with constraints and solver; bounded repair",
+      "verification": "Key state reachability, holdout seeds, no infinite generation",
+      "algorithmDomains": [
+        "level-design",
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-064",
+      "family": "World",
+      "name": "Modular city",
+      "implementation": "Road graph, parcel constraints, modular snapping; navigation",
+      "verification": "Connectivity, collision, street width, streaming",
+      "algorithmDomains": [
+        "world-terrain",
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-065",
+      "family": "World",
+      "name": "Road and racing track",
+      "implementation": "Spline sampling, curvature and grade; checkpoints and racing line",
+      "verification": "Loop closure, safe widths, AI completion, seams",
+      "algorithmDomains": [
+        "vehicles",
+        "level-design"
+      ]
+    },
+    {
+      "id": "MEC-066",
+      "family": "NPC",
+      "name": "Patrol",
+      "implementation": "Waypoint/navmesh path; dwell and resume FSM",
+      "verification": "Unreachable point, interruption, stuck recovery",
+      "algorithmDomains": [
+        "navigation-ai"
+      ]
+    },
+    {
+      "id": "MEC-067",
+      "family": "NPC",
+      "name": "Perception",
+      "implementation": "FOV, range, LOS and sound; memory/hysteresis",
+      "verification": "Occlusion, false/true positives, detection delay",
+      "algorithmDomains": [
+        "navigation-ai",
+        "advanced-ai"
+      ]
+    },
+    {
+      "id": "MEC-068",
+      "family": "NPC",
+      "name": "Chase and search",
+      "implementation": "Path replanning bounded by rate; last known location; search state",
+      "verification": "Lost target, dynamic obstacles, unreachable, retreat",
+      "algorithmDomains": [
+        "navigation-ai"
+      ]
+    },
+    {
+      "id": "MEC-069",
+      "family": "NPC",
+      "name": "Combat AI",
+      "implementation": "Behavior tree or FSM; action selection by range/cooldowns; telegraph",
+      "verification": "No impossible actions, reactions, difficulty, encounter completion",
+      "algorithmDomains": [
+        "navigation-ai"
+      ]
+    },
+    {
+      "id": "MEC-070",
+      "family": "NPC",
+      "name": "Crowd",
+      "implementation": "Local steering/avoidance or flow field; partition and priority",
+      "verification": "Congestion, narrow passages, deadlocks, scale",
+      "algorithmDomains": [
+        "advanced-ai",
+        "navigation-ai"
+      ]
+    },
+    {
+      "id": "MEC-071",
+      "family": "NPC",
+      "name": "Utility schedules",
+      "implementation": "Score actions by needs and schedule; hysteresis and tie break",
+      "verification": "Starvation, changing needs, long simulation",
+      "algorithmDomains": [
+        "advanced-ai"
+      ]
+    },
+    {
+      "id": "MEC-072",
+      "family": "NPC",
+      "name": "Group tactics",
+      "implementation": "Roles and blackboard; assignment and position constraints",
+      "verification": "Role loss, communication delays, no invalid overlap",
+      "algorithmDomains": [
+        "advanced-ai"
+      ]
+    },
+    {
+      "id": "MEC-073",
+      "family": "Vehicle",
+      "name": "Wheel vehicle",
+      "implementation": "Wheel contact/suspension, slip forces, drivetrain; fixed physics",
+      "verification": "Acceleration/brake, grip curves, uneven road, crash recovery",
+      "algorithmDomains": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "MEC-074",
+      "family": "Vehicle",
+      "name": "Gear shifting",
+      "implementation": "Torque/RPM mapping; gear FSM; shift constraints",
+      "verification": "Neutral/reverse, redline, high load, automatic/manual",
+      "algorithmDomains": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "MEC-075",
+      "family": "Vehicle",
+      "name": "Drift",
+      "implementation": "Slip and yaw; assist if arcade; score gates",
+      "verification": "Entry/exit, wall collision, score and handling",
+      "algorithmDomains": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "MEC-076",
+      "family": "Vehicle",
+      "name": "Vehicle damage",
+      "implementation": "Impact threshold and part state; bounded deformation/visual changes",
+      "verification": "Repeated collisions, repair, no invalid physics",
+      "algorithmDomains": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "MEC-077",
+      "family": "Vehicle",
+      "name": "Racing AI",
+      "implementation": "Spline racing line, lookahead, PID; obstacle handling",
+      "verification": "All tracks, overtaking, recovery, lap completion",
+      "algorithmDomains": [
+        "vehicles",
+        "navigation-ai"
+      ]
+    },
+    {
+      "id": "MEC-078",
+      "family": "Vehicle",
+      "name": "Aircraft",
+      "implementation": "Forces from lift/drag/thrust; quaternion attitude; control modes",
+      "verification": "Stall if modeled, takeoff/landing, timestep stability",
+      "algorithmDomains": [
+        "vehicles",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-079",
+      "family": "Vehicle",
+      "name": "Boat",
+      "implementation": "Buoyancy samples, drag, water flow, steering",
+      "verification": "Tilt, waves, docking, recovery",
+      "algorithmDomains": [
+        "physics",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-080",
+      "family": "Vehicle",
+      "name": "Train",
+      "implementation": "Rail spline/graph constraints; route and signal state",
+      "verification": "Switches, stops, collisions, timetable",
+      "algorithmDomains": [
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-081",
+      "family": "Puzzle",
+      "name": "Match and cascade",
+      "implementation": "Scan matches, clear, gravity, refill; bounded cascade",
+      "verification": "Legal swaps, no moves, scoring, no infinite cascade",
+      "algorithmDomains": [
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-082",
+      "family": "Puzzle",
+      "name": "Sliding tiles",
+      "implementation": "Parity-valid shuffle and move graph; search oracle",
+      "verification": "Reachable goal, undo, illegal moves",
+      "algorithmDomains": [
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-083",
+      "family": "Puzzle",
+      "name": "Lock-key",
+      "implementation": "Search augmented state (location, keys, flags)",
+      "verification": "All mandatory objectives reachable, no circular dependencies",
+      "algorithmDomains": [
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-084",
+      "family": "Puzzle",
+      "name": "Physics mechanism",
+      "implementation": "Define allowed manipulations; constraint and runtime solution",
+      "verification": "Replay solution, reset, edge conditions",
+      "algorithmDomains": [
+        "physics",
+        "level-design"
+      ]
+    },
+    {
+      "id": "MEC-085",
+      "family": "Puzzle",
+      "name": "Constraint puzzle",
+      "implementation": "Generate valid solutions then clues; solver checks uniqueness if required",
+      "verification": "Multiple/zero solutions, difficulty, hints",
+      "algorithmDomains": [
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-086",
+      "family": "Board",
+      "name": "Turn scheduler",
+      "implementation": "Explicit phase and ownership; stable order; validate action",
+      "verification": "Skip, timeout, ties, no double turns",
+      "algorithmDomains": [
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-087",
+      "family": "Board",
+      "name": "Card draw",
+      "implementation": "Seeded Fisher-Yates; draw/discard/exhaust rules",
+      "verification": "Uniform shuffle test, empty deck, hidden information",
+      "algorithmDomains": [
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-088",
+      "family": "Board",
+      "name": "Board game AI",
+      "implementation": "Generate legal actions; minimax/MCTS where justified",
+      "verification": "Known tactical fixtures, time budget, legal output",
+      "algorithmDomains": [
+        "navigation-ai",
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-089",
+      "family": "Board",
+      "name": "Grid movement",
+      "implementation": "A*/Dijkstra with occupied tiles and movement budgets",
+      "verification": "Blocked path, diagonal policy, range, dynamic units",
+      "algorithmDomains": [
+        "navigation-ai"
+      ]
+    },
+    {
+      "id": "MEC-090",
+      "family": "Multiplayer",
+      "name": "Lobby and matchmaking",
+      "implementation": "Session lifecycle; validated team/skill assignment",
+      "verification": "Join/leave, timeout, duplicate requests, fairness",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-091",
+      "family": "Multiplayer",
+      "name": "Replication",
+      "implementation": "Authoritative state snapshots/deltas and ownership",
+      "verification": "Loss, jitter, ordering, late join, invalid client state",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-092",
+      "family": "Multiplayer",
+      "name": "Prediction",
+      "implementation": "Client prediction and server reconciliation with input sequence",
+      "verification": "Correction, latency, replay and divergence",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-093",
+      "family": "Multiplayer",
+      "name": "Rollback",
+      "implementation": "Deterministic state save/restore and input history",
+      "verification": "Late inputs, resimulation, stable result and CPU budget",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-094",
+      "family": "Multiplayer",
+      "name": "Reconnect",
+      "implementation": "Session identity, resume token, authoritative state restore",
+      "verification": "Expired session, duplicate client, lost connection",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-095",
+      "family": "Multiplayer",
+      "name": "Interest management",
+      "implementation": "Spatial/grid or relevance groups with enter/exit hysteresis",
+      "verification": "Boundary churn, hidden state, scale",
+      "algorithmDomains": [
+        "network-save",
+        "advanced-ai"
+      ]
+    },
+    {
+      "id": "MEC-096",
+      "family": "Persistence",
+      "name": "Save and load",
+      "implementation": "Versioned schema; atomic write; checksums and backup; migrations",
+      "verification": "Interrupted writes, corruption, old versions, missing content",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-097",
+      "family": "Persistence",
+      "name": "Settings",
+      "implementation": "Typed defaults, validation, apply/restore on failure",
+      "verification": "Resolution fallback, remap conflicts, restart",
+      "algorithmDomains": [
+        "ui-ux",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-098",
+      "family": "Persistence",
+      "name": "Offline recovery",
+      "implementation": "Reconcile pending commands idempotently; no duplicate grants",
+      "verification": "Repeated retries, clock anomalies, concurrent saves",
+      "algorithmDomains": [
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-099",
+      "family": "UI",
+      "name": "HUD",
+      "implementation": "Bind view to authoritative gameplay state; layout and safe area",
+      "verification": "State updates, multiple resolutions, readability",
+      "algorithmDomains": [
+        "ui-ux"
+      ]
+    },
+    {
+      "id": "MEC-100",
+      "family": "UI",
+      "name": "Menus and pause",
+      "implementation": "Explicit UI stack and game time policy; input focus",
+      "verification": "Pause/resume, back navigation, multiplayer restriction",
+      "algorithmDomains": [
+        "ui-ux"
+      ]
+    },
+    {
+      "id": "MEC-101",
+      "family": "UI",
+      "name": "Tutorial",
+      "implementation": "Task-state sequence; hints from observed behavior; skip/replay",
+      "verification": "First-time flow, wrong action, skip, retry",
+      "algorithmDomains": [
+        "ui-ux",
+        "level-design"
+      ]
+    },
+    {
+      "id": "MEC-102",
+      "family": "UI",
+      "name": "Map and minimap",
+      "implementation": "World-to-map transform; icon filtering; fog-of-war",
+      "verification": "Coordinate accuracy, markers, zoom, hidden info",
+      "algorithmDomains": [
+        "ui-ux",
+        "world-terrain"
+      ]
+    },
+    {
+      "id": "MEC-103",
+      "family": "UI",
+      "name": "Accessibility settings",
+      "implementation": "Remap, subtitles, text scale, reduce motion, color-independent cues",
+      "verification": "Keyboard/gamepad navigation, no blocked states, actual devices",
+      "algorithmDomains": [
+        "ui-ux"
+      ]
+    },
+    {
+      "id": "MEC-104",
+      "family": "Audio",
+      "name": "Footsteps",
+      "implementation": "Surface detection; distance/animation event gating; randomized variants",
+      "verification": "Surface switch, rate, no duplicate sound",
+      "algorithmDomains": [
+        "audio-vfx"
+      ]
+    },
+    {
+      "id": "MEC-105",
+      "family": "Audio",
+      "name": "Vehicle engine",
+      "implementation": "RPM/load layered loops; pitch and mixer limits",
+      "verification": "Shift transition, idle, clipping, repeated playback",
+      "algorithmDomains": [
+        "audio-vfx",
+        "vehicles"
+      ]
+    },
+    {
+      "id": "MEC-106",
+      "family": "Audio",
+      "name": "Dynamic music",
+      "implementation": "State-driven layers and beat-scheduled transitions",
+      "verification": "Seam, pause/resume, timing, loop",
+      "algorithmDomains": [
+        "audio-vfx"
+      ]
+    },
+    {
+      "id": "MEC-107",
+      "family": "Audio",
+      "name": "Spatial sound",
+      "implementation": "Distance attenuation, occlusion and listener policy",
+      "verification": "Directional accuracy, obstructed audio, clipping",
+      "algorithmDomains": [
+        "audio-vfx"
+      ]
+    },
+    {
+      "id": "MEC-108",
+      "family": "VFX",
+      "name": "Impact feedback",
+      "implementation": "Event-driven pooled particles and decals; lifetime and budget",
+      "verification": "Correct timing, pool reset, overdraw, visibility",
+      "algorithmDomains": [
+        "audio-vfx",
+        "graphics"
+      ]
+    },
+    {
+      "id": "MEC-109",
+      "family": "VFX",
+      "name": "Weather particles",
+      "implementation": "Bounded emitters near camera; world/scene state integration",
+      "verification": "Long session, culling, overdraw, transition",
+      "algorithmDomains": [
+        "audio-vfx",
+        "world-simulation"
+      ]
+    },
+    {
+      "id": "MEC-110",
+      "family": "XR",
+      "name": "Grab interaction",
+      "implementation": "Tracked input, grab anchors, motion and release velocity",
+      "verification": "Device tracking loss, collision, handedness, comfort",
+      "algorithmDomains": [
+        "physics",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-111",
+      "family": "XR",
+      "name": "Teleport locomotion",
+      "implementation": "Arc raycast; valid destination and comfort fade",
+      "verification": "Blocked surface, tracking loss, reachable areas",
+      "algorithmDomains": [
+        "movement",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-112",
+      "family": "XR",
+      "name": "AR placement",
+      "implementation": "Tracked plane/anchor state; scale and persistence policy",
+      "verification": "Tracking loss, invalid anchors, actual device",
+      "algorithmDomains": [
+        "world-simulation",
+        "ui-ux"
+      ]
+    },
+    {
+      "id": "MEC-113",
+      "family": "Movement",
+      "name": "Wall jump",
+      "implementation": "Probe eligible wall, validate cooldown and surface normal, combine upward velocity and outward impulse; consume buffered jump once",
+      "verification": "Wall sides, corner, repeated press, reattach cooldown, jump height",
+      "algorithmDomains": [
+        "advanced-movement",
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-114",
+      "family": "Movement",
+      "name": "Air control",
+      "implementation": "Project input onto horizontal plane and cap acceleration and air speed; apply gravity separately",
+      "verification": "No midair speed exploit; release and opposite direction, tick rates",
+      "algorithmDomains": [
+        "movement",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-115",
+      "family": "Movement",
+      "name": "Ledge hanging",
+      "implementation": "Detect ledge clearance and hand anchor, enter hang with motion disabled, climb only if capsule clears top",
+      "verification": "Low ceiling, invalid ledge, release, moving ledge",
+      "algorithmDomains": [
+        "advanced-movement",
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-116",
+      "family": "Movement",
+      "name": "Gliding",
+      "implementation": "Switch to air state, bound descent and forward acceleration, exit on valid ground",
+      "verification": "No altitude gain absent design, stamina, transition and terrain collision",
+      "algorithmDomains": [
+        "movement",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-117",
+      "family": "Movement",
+      "name": "Zipline",
+      "implementation": "Project onto arc-length parameter, move along spline, release at end with declared momentum",
+      "verification": "Entry distance, occupied line, endpoints, save/recovery",
+      "algorithmDomains": [
+        "advanced-movement",
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-118",
+      "family": "Movement",
+      "name": "Knockback recovery",
+      "implementation": "Apply impulse/kinematic velocity under hitstun state, sweep movement, exit when timer and safety conditions met",
+      "verification": "Wall contacts, simultaneous hits, immunity rules, no stuck recovery",
+      "algorithmDomains": [
+        "physics",
+        "combat-interaction"
+      ]
+    },
+    {
+      "id": "MEC-119",
+      "family": "Combat",
+      "name": "Weapon reload",
+      "implementation": "Track magazine, reserve, reload state and commit instant; interrupt only under defined rules",
+      "verification": "Ammo conservation, empty reserve, swap, repeated reload, cancel",
+      "algorithmDomains": [
+        "combat-interaction",
+        "network-security"
+      ]
+    },
+    {
+      "id": "MEC-120",
+      "family": "Combat",
+      "name": "Recoil and spread",
+      "implementation": "Separate visual kick and authored aim/spread model; seeded spread within cone; reset after defined recovery",
+      "verification": "Angle bounds, identical seed, ADS transitions, weapon swap",
+      "algorithmDomains": [
+        "combat-interaction",
+        "movement"
+      ]
+    },
+    {
+      "id": "MEC-121",
+      "family": "Combat",
+      "name": "Charge attack",
+      "implementation": "Capture press/release ticks, map bounded charge to effect, reserve cost and commit exactly once",
+      "verification": "Early release, full charge, interruption and double release",
+      "algorithmDomains": [
+        "combat-interaction",
+        "systems-and-genres"
+      ]
+    },
+    {
+      "id": "MEC-122",
+      "family": "Combat",
+      "name": "Damage over time",
+      "implementation": "Schedule ticks by simulation clock; define stacking and expiration order; clamp health",
+      "verification": "Same elapsed time at frame rates, dispel, immunity and death",
+      "algorithmDomains": [
+        "combat-interaction",
+        "simulation-systems"
+      ]
+    },
+    {
+      "id": "MEC-123",
+      "family": "Combat",
+      "name": "Area telegraph",
+      "implementation": "Render indicator from the same authoritative region and timing as effect; damage targets only at commit",
+      "verification": "Boundary, visual alignment, interrupted cast, occlusion rules",
+      "algorithmDomains": [
+        "combat-interaction",
+        "graphics"
+      ]
+    },
+    {
+      "id": "MEC-124",
+      "family": "Combat",
+      "name": "Round and rematch",
+      "implementation": "State machine for ready, active, overtime, results, reset; clear temporary effects and scores by rule",
+      "verification": "Tie, simultaneous wins, rematch, timer pause",
+      "algorithmDomains": [
+        "specialized-gameplay",
+        "testing"
+      ]
+    },
+    {
+      "id": "MEC-125",
+      "family": "NPC",
+      "name": "Cover selection",
+      "implementation": "Score reachable cover by LOS, exposure, occupancy, path cost; reserve best feasible point",
+      "verification": "Unreachable cover, threat movement, concurrent reservation",
+      "algorithmDomains": [
+        "navigation-ai",
+        "advanced-ai"
+      ]
+    },
+    {
+      "id": "MEC-126",
+      "family": "NPC",
+      "name": "Noise distraction",
+      "implementation": "Publish bounded spatial noise event, filter listeners by range and occlusion rule, update investigation target",
+      "verification": "Silent actions, blocked sound, decay and competing stimulus",
+      "algorithmDomains": [
+        "navigation-ai",
+        "audio-vfx"
+      ]
+    },
+    {
+      "id": "MEC-127",
+      "family": "NPC",
+      "name": "Escort formation",
+      "implementation": "Assign formation slots and replan around obstacles; define abandonment/rejoin conditions",
+      "verification": "Narrow corridor, leader speed change, obstacle and reset",
+      "algorithmDomains": [
+        "advanced-ai",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-128",
+      "family": "NPC",
+      "name": "Enemy encounter director",
+      "implementation": "Select affordable encounter from pacing state and spawn constraints; rate-limit spikes",
+      "verification": "Spawn outside prohibited view; difficulty cap, no softlock on failed spawn",
+      "algorithmDomains": [
+        "level-design",
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-129",
+      "family": "NPC",
+      "name": "Traffic following",
+      "implementation": "Use desired-speed and gap model or lane cells; maintain intersection reservation; recovery when blocked",
+      "verification": "Stopped leader, merges, crossings, no overlap, throughput",
+      "algorithmDomains": [
+        "simulation-systems",
+        "advanced-ai"
+      ]
+    },
+    {
+      "id": "MEC-130",
+      "family": "NPC",
+      "name": "Job assignment",
+      "implementation": "Queue job requests, validate skill/location availability, select priority or cost, release on cancellation",
+      "verification": "No duplicated assignment, starvation, worker unavailable",
+      "algorithmDomains": [
+        "operations-simulation",
+        "simulation-systems"
+      ]
+    },
+    {
+      "id": "MEC-131",
+      "family": "Progression",
+      "name": "Branching narrative",
+      "implementation": "Maintain story node and fact state; validate choices; apply effects atomically before transition",
+      "verification": "Every intended ending reachable; no duplicate consequences after reload",
+      "algorithmDomains": [
+        "narrative-social",
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-132",
+      "family": "Progression",
+      "name": "Clue deduction",
+      "implementation": "Represent clues as facts and rules; validate solution and alternatives; expose evidence in UI",
+      "verification": "No inaccessible prerequisite, wrong answer recovery, branch consistency",
+      "algorithmDomains": [
+        "narrative-social",
+        "board-puzzles"
+      ]
+    },
+    {
+      "id": "MEC-133",
+      "family": "Progression",
+      "name": "Run meta progression",
+      "implementation": "Separate per-run and persistent state; commit earned unlocks once at terminal transition",
+      "verification": "Death/reset, duplicate rewards, seed separation, reload",
+      "algorithmDomains": [
+        "progression-balance",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-134",
+      "family": "Progression",
+      "name": "Reputation and faction",
+      "implementation": "Bound directed relationship changes; thresholds with hysteresis; gate content on explicit state",
+      "verification": "Threshold oscillation, competing factions, save migration",
+      "algorithmDomains": [
+        "narrative-social",
+        "progression-balance"
+      ]
+    },
+    {
+      "id": "MEC-135",
+      "family": "Progression",
+      "name": "Tutorial mastery",
+      "implementation": "Track demonstrated actions rather than elapsed time; show next relevant hint and allow retry/skip",
+      "verification": "No impossible required action, false completion, accessibility and replay",
+      "algorithmDomains": [
+        "narrative-social",
+        "ui-ux"
+      ]
+    },
+    {
+      "id": "MEC-136",
+      "family": "Economy",
+      "name": "Production chain",
+      "implementation": "Model recipes, input/output capacity, processing time and buffers; reserve materials and commit once",
+      "verification": "Conservation, full output, cancellation, power loss and cycle",
+      "algorithmDomains": [
+        "simulation-systems",
+        "operations-simulation"
+      ]
+    },
+    {
+      "id": "MEC-137",
+      "family": "Economy",
+      "name": "Service queue",
+      "implementation": "Enqueue arrivals by declared policy; assign staff/capacity; record service and abandonment",
+      "verification": "Zero capacity, burst arrivals, starvation, throughput under load",
+      "algorithmDomains": [
+        "simulation-systems",
+        "operations-simulation"
+      ]
+    },
+    {
+      "id": "MEC-138",
+      "family": "Economy",
+      "name": "Crop growth",
+      "implementation": "Integrate bounded growth with weather/soil/season inputs; harvest only at maturity",
+      "verification": "Time skip, zero water, harvest twice, persistence",
+      "algorithmDomains": [
+        "simulation-systems",
+        "world-simulation"
+      ]
+    },
+    {
+      "id": "MEC-139",
+      "family": "Economy",
+      "name": "Construction cost transaction",
+      "implementation": "Validate placement and resources, reserve and commit atomically, refund on defined cancellation",
+      "verification": "Invalid placement no spend; simultaneous purchase, cancel and reload",
+      "algorithmDomains": [
+        "simulation-systems",
+        "network-security"
+      ]
+    },
+    {
+      "id": "MEC-140",
+      "family": "Economy",
+      "name": "Market order matching",
+      "implementation": "Match price/time-priority legal orders, reserve assets, settle atomically, cap quantities",
+      "verification": "Partial fill, stale order, duplicate settle, balance conservation",
+      "algorithmDomains": [
+        "operations-simulation",
+        "network-security"
+      ]
+    },
+    {
+      "id": "MEC-141",
+      "family": "World",
+      "name": "Road intersection",
+      "implementation": "Build typed road graph, assign lanes and intersection conflicts; reserve turns or signals",
+      "verification": "Dead ends, crossing conflicts, reroute and invalid geometry",
+      "algorithmDomains": [
+        "world-terrain",
+        "simulation-systems"
+      ]
+    },
+    {
+      "id": "MEC-142",
+      "family": "World",
+      "name": "Water level and buoyancy",
+      "implementation": "Sample water height and forces at hull points; integrate with Rigidbody fixed step",
+      "verification": "Rest equilibrium, wave transitions, mass scaling and water exit",
+      "algorithmDomains": [
+        "physics",
+        "render-audio"
+      ]
+    },
+    {
+      "id": "MEC-143",
+      "family": "World",
+      "name": "Procedural weather event",
+      "implementation": "Advance seeded weather state with durations, transition curves, gameplay effects and visuals",
+      "verification": "No duplicate event, seed replay, safe transition and save restore",
+      "algorithmDomains": [
+        "world-simulation",
+        "audio-vfx"
+      ]
+    },
+    {
+      "id": "MEC-144",
+      "family": "World",
+      "name": "Fog of war",
+      "implementation": "Compute visibility from owned units; distinguish unexplored, remembered, current; update presentation",
+      "verification": "Occlusion, ownership change, hidden entities and multiplayer secrecy",
+      "algorithmDomains": [
+        "spatial-grid",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-145",
+      "family": "World",
+      "name": "Destructible support graph",
+      "implementation": "Track structural connectivity and support, invalidate affected regions, apply bounded collapse",
+      "verification": "Unsupported pieces fall, valid bridge, collider cleanup and save",
+      "algorithmDomains": [
+        "geometry-spatial",
+        "physics"
+      ]
+    },
+    {
+      "id": "MEC-146",
+      "family": "World",
+      "name": "Dungeon lock and key",
+      "implementation": "Generate or author prerequisite graph before geometry; prove each key reachable before consuming lock",
+      "verification": "No circular prerequisite, optional routes, state after death/save",
+      "algorithmDomains": [
+        "advanced-levels",
+        "level-design"
+      ]
+    },
+    {
+      "id": "MEC-147",
+      "family": "Puzzle",
+      "name": "Sokoban push rules",
+      "implementation": "Represent walls, goals, crates and player; allow legal adjacent push only; solver checks goal occupancy",
+      "verification": "Invalid double push, dead square, solved board, undo/reset",
+      "algorithmDomains": [
+        "board-puzzles",
+        "testing"
+      ]
+    },
+    {
+      "id": "MEC-148",
+      "family": "Puzzle",
+      "name": "Nonogram line clues",
+      "implementation": "Maintain marked cells; evaluate row/column runs; use constraint solver for generation and hint",
+      "verification": "Empty line, contradictory clues, multiple solution policy",
+      "algorithmDomains": [
+        "board-puzzles",
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-149",
+      "family": "Puzzle",
+      "name": "Sudoku constraints",
+      "implementation": "Track row/column/box domains, validate givens, solver and uniqueness policy",
+      "verification": "Duplicate number, empty board, multiple solution, valid completion",
+      "algorithmDomains": [
+        "board-puzzles",
+        "advanced-levels"
+      ]
+    },
+    {
+      "id": "MEC-150",
+      "family": "Puzzle",
+      "name": "Falling blocks",
+      "implementation": "Fixed grid, bag, gravity timer, collision, ordered kick rules and row clear",
+      "verification": "Top-out, rotation at wall, simultaneous clear, seeded bag",
+      "algorithmDomains": [
+        "board-puzzles",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-151",
+      "family": "Puzzle",
+      "name": "Word matching",
+      "implementation": "Normalize language according to declared rules, validate dictionary and path/adjacency, score once",
+      "verification": "Unicode, repeated letters, invalid word, locale",
+      "algorithmDomains": [
+        "systems-and-genres",
+        "testing"
+      ]
+    },
+    {
+      "id": "MEC-152",
+      "family": "Board",
+      "name": "Legal move generator",
+      "implementation": "Separate rule state from presentation; generate moves using current turn, constraints and terminal rules",
+      "verification": "Known-answer move lists, terminal, invalid action, undo invariant",
+      "algorithmDomains": [
+        "board-search",
+        "board-puzzles"
+      ]
+    },
+    {
+      "id": "MEC-153",
+      "family": "Board",
+      "name": "Hidden hand information",
+      "implementation": "Store secret state only on authority; expose per-player view; sample unseen cards without leakage",
+      "verification": "Spectator, replay redaction, reconnect, opponent cannot inspect secret",
+      "algorithmDomains": [
+        "board-puzzles",
+        "network-security"
+      ]
+    },
+    {
+      "id": "MEC-154",
+      "family": "Board",
+      "name": "Card effect resolution",
+      "implementation": "Queue effects in declared priority, validate targets at resolution, use stable IDs and loop limits",
+      "verification": "Simultaneous triggers, empty deck, cancellation and infinite loops",
+      "algorithmDomains": [
+        "specialized-gameplay",
+        "testing"
+      ]
+    },
+    {
+      "id": "MEC-155",
+      "family": "Board",
+      "name": "Draft and deck validation",
+      "implementation": "Enforce deck sizes, duplicates and permitted categories; use seeded pool; atomically commit selection",
+      "verification": "Illegal card, incomplete deck, timeout, restart and no card duplication",
+      "algorithmDomains": [
+        "specialized-gameplay",
+        "board-puzzles"
+      ]
+    },
+    {
+      "id": "MEC-156",
+      "family": "Rhythm",
+      "name": "Beat chart and judgement",
+      "implementation": "Schedule audio with DSP clock; judge timestamp offset against nonoverlapping windows; consume note once",
+      "verification": "Exact boundaries, calibrated offset, pause and frame rates",
+      "algorithmDomains": [
+        "render-audio",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-157",
+      "family": "Rhythm",
+      "name": "Hold note",
+      "implementation": "Track press window and release duration on DSP clock; score ticks and end once",
+      "verification": "Early release, duplicate event, pause, missed start",
+      "algorithmDomains": [
+        "render-audio",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-158",
+      "family": "Sports",
+      "name": "Ball possession",
+      "implementation": "Define authoritative ownership and free-ball states; use geometric/control eligibility; resolve simultaneous contacts",
+      "verification": "Boundary, contested pickup, pass, turnover, invalid owner",
+      "algorithmDomains": [
+        "physics",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-159",
+      "family": "Sports",
+      "name": "Match rules and clock",
+      "implementation": "Author rule events and restart states; separate elapsed game time and display; score once",
+      "verification": "Goal boundary, foul, timeout, tie and simultaneous events",
+      "algorithmDomains": [
+        "specialized-gameplay",
+        "testing"
+      ]
+    },
+    {
+      "id": "MEC-160",
+      "family": "Sports",
+      "name": "Formation and passing",
+      "implementation": "Assign role slots; evaluate legal pass targets using travel/intercept time and risk; preserve fallback",
+      "verification": "Blocked target, offside if required, team transitions and no impossible teleport",
+      "algorithmDomains": [
+        "specialized-gameplay",
+        "advanced-ai"
+      ]
+    },
+    {
+      "id": "MEC-161",
+      "family": "Multiplayer",
+      "name": "Server action authority",
+      "implementation": "Validate ownership, tick, sequence and rule legality before changing authoritative state",
+      "verification": "Forged packet, duplicate, stale, legal delayed input",
+      "algorithmDomains": [
+        "network-security",
+        "network-save"
+      ]
+    },
+    {
+      "id": "MEC-162",
+      "family": "Multiplayer",
+      "name": "Spectator and replay",
+      "implementation": "Replicate permitted public view, align replay to ticks, redact private state; apply delay if required",
+      "verification": "Hidden state not exposed, late join and replay parity",
+      "algorithmDomains": [
+        "network-runtime",
+        "network-security"
+      ]
+    },
+    {
+      "id": "MEC-163",
+      "family": "Multiplayer",
+      "name": "Session migration",
+      "implementation": "Snapshot authorized session, elect or select authority per protocol, restore with epoch and validation",
+      "verification": "Lost host, conflicting authority, incomplete snapshot, recovery or clear failure",
+      "algorithmDomains": [
+        "network-runtime",
+        "network-security"
+      ]
+    },
+    {
+      "id": "MEC-164",
+      "family": "Automation",
+      "name": "Circuit and signal network",
+      "implementation": "Represent typed ports, graph connections, tick or event evaluation; define cycle semantics and limit execution",
+      "verification": "Type mismatch, feedback, deterministic order, disconnect and undo",
+      "algorithmDomains": [
+        "operations-simulation",
+        "simulation-systems"
+      ]
+    },
+    {
+      "id": "MEC-165",
+      "family": "Automation",
+      "name": "Programmable machine",
+      "implementation": "Execute bounded instruction VM with validated opcodes, deterministic step budget and isolated state",
+      "verification": "Infinite loop, invalid opcode, reset, output and resource bounds",
+      "algorithmDomains": [
+        "simulation-systems",
+        "testing"
+      ]
+    },
+    {
+      "id": "MEC-166",
+      "family": "XR",
+      "name": "Comfort locomotion",
+      "implementation": "Use teleport/snap turn or comfort-approved motion; configurable speed and vignette; preserve tracking reference",
+      "verification": "Tracking loss, boundaries, recenter, physical device and human comfort",
+      "algorithmDomains": [
+        "ui-ux",
+        "specialized-gameplay"
+      ]
+    },
+    {
+      "id": "MEC-167",
+      "family": "XR",
+      "name": "Hand and controller interaction",
+      "implementation": "Resolve selected target and grab pose from tracking; detach on loss; avoid conflicting ownership",
+      "verification": "Two hands, invalid tracking, collision, device-specific input",
+      "algorithmDomains": [
+        "specialized-gameplay",
+        "physics"
+      ]
+    }
+  ]
+}

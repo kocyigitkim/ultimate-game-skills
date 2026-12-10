@@ -1,0 +1,24 @@
+{
+  "queries": [],
+  "candidates": [
+    {
+      "id": "CANDIDATE-001",
+      "assetRequirementId": "",
+      "provider": "",
+      "providerId": "",
+      "sourceUrl": "",
+      "retrievedAt": null,
+      "author": "",
+      "licenseEvidence": null,
+      "rightsStatus": "NOT_RUN",
+      "format": "",
+      "cost": null,
+      "costUnit": null,
+      "technicalFit": null,
+      "artFit": null,
+      "score": null,
+      "selected": false,
+      "rejectionReasons": []
+    }
+  ]
+}

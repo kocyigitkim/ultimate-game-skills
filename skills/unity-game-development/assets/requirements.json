@@ -1,0 +1,15 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "",
+      "mandatory": true,
+      "acceptanceOracle": "",
+      "dependencies": [],
+      "algorithmIds": [],
+      "assetIds": [],
+      "testIds": [],
+      "status": "NOT_RUN"
+    }
+  ]
+}

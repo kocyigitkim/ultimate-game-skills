@@ -1,0 +1,19 @@
+{
+  "candidate": "",
+  "unityVersion": "",
+  "gitCommit": "",
+  "buildSha256": "",
+  "buildPaths": [],
+  "technicalStatus": "NOT_RUN",
+  "experienceStatus": "FUN_UNTESTED",
+  "platformApprovalStatus": "NOT_RUN",
+  "publicationStatus": "NOT_RUN",
+  "gates": [],
+  "openDefects": [],
+  "missingTests": [],
+  "limitations": [],
+  "buildInstructions": "",
+  "testInstructions": "",
+  "evidenceIds": [],
+  "deliveryStatus": "NOT_RUN"
+}

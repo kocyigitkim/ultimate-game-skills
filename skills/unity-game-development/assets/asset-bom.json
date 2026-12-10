@@ -1,0 +1,18 @@
+{
+  "requirements": [
+    {
+      "id": "ASSET-REQ-001",
+      "requirementIds": [],
+      "category": "",
+      "role": "",
+      "quantity": 1,
+      "reusePolicy": "",
+      "artDNARef": null,
+      "technicalConstraints": {},
+      "requiredRights": [],
+      "dependencies": [],
+      "acceptedAssetIds": [],
+      "status": "NOT_RUN"
+    }
+  ]
+}

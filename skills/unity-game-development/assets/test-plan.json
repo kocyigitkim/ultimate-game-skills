@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "id": "TEST-001",
+      "requirementIds": [],
+      "category": "PlayMode",
+      "fixture": "",
+      "preconditions": [],
+      "inputs": [],
+      "expected": "",
+      "tolerance": null,
+      "target": "",
+      "seed": null,
+      "status": "NOT_RUN",
+      "evidenceIds": []
+    }
+  ],
+  "coverage": []
+}

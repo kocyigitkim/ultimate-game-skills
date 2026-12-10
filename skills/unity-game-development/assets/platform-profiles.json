@@ -1,0 +1,90 @@
+{
+  "version": "2.0.0-alpha.2",
+  "count": 14,
+  "records": [
+    {
+      "id": "PLT-01",
+      "name": "Windows",
+      "implementation": "Keyboard, mouse, controller; DirectX/Vulkan where supported",
+      "acceptance": "Representative min-spec PC, graphics settings, clean install, focus loss, window/fullscreen, crash logs"
+    },
+    {
+      "id": "PLT-02",
+      "name": "macOS",
+      "implementation": "Metal, keyboard/controller, Apple Silicon or required architecture",
+      "acceptance": "Actual Mac target, package launch, signing/notarization when required, graphics performance"
+    },
+    {
+      "id": "PLT-03",
+      "name": "Linux",
+      "implementation": "Supported graphics APIs, distribution dependencies, input",
+      "acceptance": "Representative distro/driver, clean package, permissions, audio and controller"
+    },
+    {
+      "id": "PLT-04",
+      "name": "Steam Deck",
+      "implementation": "Linux or Proton compatibility; gamepad and handheld display",
+      "acceptance": "Actual device or explicitly qualified substitute, UI size, suspend/resume, performance, battery/thermal"
+    },
+    {
+      "id": "PLT-05",
+      "name": "Android",
+      "implementation": "Touch, safe areas, graphics tiers and app lifecycle",
+      "acceptance": "Physical device matrix, thermal, memory, interrupts, suspend/resume, signed package"
+    },
+    {
+      "id": "PLT-06",
+      "name": "iOS",
+      "implementation": "Touch, Metal, safe areas, signing and lifecycle",
+      "acceptance": "Physical iPhone/iPad targets, thermal, memory, permission prompts, signed package"
+    },
+    {
+      "id": "PLT-07",
+      "name": "Web",
+      "implementation": "Unity Web build, browser capabilities, memory and loading",
+      "acceptance": "Supported browser matrix, audio unlock, focus, storage limits, load time, offline behavior if promised"
+    },
+    {
+      "id": "PLT-08",
+      "name": "PlayStation",
+      "implementation": "Authorized SDK, platform requirements and controller",
+      "acceptance": "Authorized devkit and SDK; no certification claim without external platform checks"
+    },
+    {
+      "id": "PLT-09",
+      "name": "Xbox",
+      "implementation": "Authorized SDK, platform requirements and controller",
+      "acceptance": "Authorized devkit and SDK; no certification claim without external platform checks"
+    },
+    {
+      "id": "PLT-10",
+      "name": "Nintendo",
+      "implementation": "Authorized SDK, handheld/docked targets and controller",
+      "acceptance": "Authorized devkit and SDK; no certification claim without external platform checks"
+    },
+    {
+      "id": "PLT-11",
+      "name": "VR",
+      "implementation": "XR provider, tracked inputs, stereo rendering and comfort",
+      "acceptance": "Actual headset, tracking loss, recentering, comfort, frame time, boundary and locomotion"
+    },
+    {
+      "id": "PLT-12",
+      "name": "AR",
+      "implementation": "AR Foundation or compatible provider, tracking and anchors",
+      "acceptance": "Actual device, tracking loss, scale, surfaces, occlusion, permission handling"
+    },
+    {
+      "id": "PLT-13",
+      "name": "Mixed reality",
+      "implementation": "Provider-specific spatial mesh, anchors, interaction and safety boundaries",
+      "acceptance": "Actual headset, tracking, environment changes, spatial UI, accessibility and comfort"
+    },
+    {
+      "id": "PLT-14",
+      "name": "Dedicated server",
+      "implementation": "Headless build, authority, persistence, logs and deployment",
+      "acceptance": "Multiple real clients, packet loss/jitter, reconnect, load, graceful shutdown, security"
+    }
+  ]
+}

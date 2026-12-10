@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0-alpha.2",
+  "type": "STATIC_VALIDATOR_NEGATIVE_CONTROLS",
+  "cases": [
+    {"mutation": "Add unknown MEC-999999 to first subgenre route", "expected": "subgenre_mechanic_refs FAIL and nonzero exit", "observed": "subgenre_mechanic_refs FAIL and nonzero exit", "result": "PASS"},
+    {"mutation": "Replace second algorithm ID with first algorithm ID", "expected": "algorithm_unique_ids FAIL and nonzero exit", "observed": "algorithm_unique_ids FAIL and nonzero exit", "result": "PASS"}
+  ],
+  "note": "Executed on temporary copies. Original package was not modified by mutations. No Unity or C# execution."
+}

@@ -1,0 +1,24 @@
+# Autonomous execution and user interaction
+
+## Communication contract
+
+The user is the game owner, not the production operator. Ask only for game information that is essential to the requested outcome: intended experience, genre, audience, target platform, core rules, creative constraints, required content, existing reference intent, or scope conflicts that cannot be resolved safely. Never ask the user to select an algorithm, Unity package, architecture, asset vendor, mesh topology, shader, test method, implementation order, fix, optimization or routine production decision. Do not require approval at each stage. No recurring questionnaires, no "shall I continue" after a gate, no handoff of work the agent can execute.
+
+At intake, inspect the request and existing project before asking. Group essential unanswered game questions into one concise interaction. Do not repeat known answers. If the user requests original ideas or delegates design, infer the creative choices, research alternatives, choose a feasible concept and record assumptions. Prefer reversible defaults; proceed even with partial answers where safe. In an existing project preserve its design unless the task changes it. During production ask about game information only if a material creative contradiction makes safe progress impossible. Otherwise record assumptions and continue. Provide concise milestone results, not requests for permission to proceed.
+
+## Authorization is not game information
+
+Never turn this preference into authority to spend money, disclose private data, accept binding terms, bypass a license, publish externally, modify account credentials, or destroy user work. Read existing authorization and tool permissions; no new paid commitment by default. Reuse prepaid credits only if an explicit project allowance covers that usage. Do not request keys in chat. For unavailable or unauthorized capabilities, try authorized local or free sources, cached assets, lawful alternatives and independent tasks. Mark the affected requirement BLOCKED if a required dependency remains unavailable. A platform-enforced consent prompt is not optional. Do not silently degrade mandatory final assets or claim success. Report residual blockers with concrete remediation in the delivery summary; only request exceptional authorization when indispensable to fulfill an explicit user request and allowed by the host. Never repeatedly solicit it.
+
+## Execution scheduler
+
+1. Build a dependency graph of requirements and work items. Give each an acceptance oracle, required capabilities, risk, estimated effort, budget, dependencies and evidence path. Mark READY only when prerequisites pass.
+2. Choose the highest-risk ready task that unblocks the most mandatory work; favor small playable increments. Parallelize read-only research, separate asset categories and independent code only when isolation and integration ownership exist. Never concurrently edit the same scene/prefab or GUID.
+3. Execute, collect evidence, run the specified checks, fix failures, and repeat. Update the queue after each gate. Do not advance a dependent task through a failed gate. Continue unrelated ready tasks if one is blocked.
+4. Diagnose before retry. For the same failure use a default of three distinct evidence-driven repair attempts; then choose a compatible alternative or mark a blocker. Separate transient network failures from invalid requests and terminal provider failures. Persist tool task IDs and query their state before retrying. Do not use unbounded loops.
+5. At host context/time/resource limits, save the next READY task, active task IDs, changed files, baseline hashes, results, spending and blocker ledger. Resume by reconciling actual state; never assume a previous success survived a change. Installation alone cannot launch a background process. A documentation skill cannot guarantee persistent execution after a host stops.
+6. Terminate when requested scope meets all applicable gates, or no safe ready work remains. Report exact partial deliverables and unverified requirements. Separate technical build readiness from human fun validation and store publication.
+
+## Decisions and escalation
+
+Use this order: explicit game constraints > approved project decisions > existing implementation contracts > observed research and experiments > reversible defaults. Log choice, alternatives, why, risks, and what would invalidate it. Do not ask the user to settle routine decisions. For irreversible operations without authorization use a non-destructive path or block. If a game requirement is ambiguous but a reversible prototype can resolve it, prototype instead of asking. When human testing is unavailable, prepare the test and mark HUMAN validation NOT_RUN; do not stall unrelated technical work or simulate human results.

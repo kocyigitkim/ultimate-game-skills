@@ -1,0 +1,645 @@
+{
+  "version": "2.0.0-alpha.2",
+  "benchmarks": [
+    {
+      "id": "BENCH-001",
+      "game": "Pong",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-002",
+      "game": "Breakout",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-003",
+      "game": "Snake",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-004",
+      "game": "Grid block puzzle",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-005",
+      "game": "Match-3",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-006",
+      "game": "Sokoban",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-007",
+      "game": "Chess",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-008",
+      "game": "Checkers",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-009",
+      "game": "2D platformer",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-010",
+      "game": "Precision platformer",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-011",
+      "game": "3D platformer",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-012",
+      "game": "FPS arena",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-013",
+      "game": "TPS cover arena",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-014",
+      "game": "Arcade racing",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-015",
+      "game": "Simulation racing",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-016",
+      "game": "Rally",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-017",
+      "game": "Tower defense",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-018",
+      "game": "RTS skirmish",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-019",
+      "game": "Turn-based tactics",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-020",
+      "game": "Roguelike dungeon",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-021",
+      "game": "Deckbuilding roguelike",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-022",
+      "game": "Action RPG",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-023",
+      "game": "Visual novel",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-024",
+      "game": "Escape room",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-025",
+      "game": "Survival crafting",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-026",
+      "game": "Voxel sandbox",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-027",
+      "game": "Factory automation",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-028",
+      "game": "City builder",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-029",
+      "game": "Rhythm game",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-030",
+      "game": "Co-op multiplayer arena",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-031",
+      "game": "VR interaction",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    },
+    {
+      "id": "BENCH-032",
+      "game": "AR placement",
+      "status": "NOT_RUN",
+      "scope": "Define small complete playable original Unity game from matching profile; freeze test acceptance criteria before work.",
+      "requiredEvidence": [
+        "source commit",
+        "Unity version",
+        "build log",
+        "exact build hash",
+        "normal-input playthrough",
+        "genre-specific assertions",
+        "performance report",
+        "asset provenance",
+        "defects",
+        "costs",
+        "experience status"
+      ],
+      "results": null
+    }
+  ]
+}

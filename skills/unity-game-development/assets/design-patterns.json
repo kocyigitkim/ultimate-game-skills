@@ -1,0 +1,186 @@
+{
+  "version": "2.0.0-alpha.2",
+  "count": 30,
+  "records": [
+    {
+      "id": "PAT-001",
+      "name": "Risk and reward",
+      "use": "Meaningful stakes and reward",
+      "validation": "Compare safe/risky options; ensure risk is telegraphed and choices are viable"
+    },
+    {
+      "id": "PAT-002",
+      "name": "Push your luck",
+      "use": "Decide whether to continue or secure reward",
+      "validation": "Check stopping and continuing are both meaningful under representative states"
+    },
+    {
+      "id": "PAT-003",
+      "name": "Meaningful choice",
+      "use": "Different consequences, not cosmetic alternatives",
+      "validation": "Map choices to reachable outcomes; test tradeoffs with players"
+    },
+    {
+      "id": "PAT-004",
+      "name": "Counterplay",
+      "use": "Opponent strategies have understandable counters",
+      "validation": "Test dominant strategy and availability/readability of counters"
+    },
+    {
+      "id": "PAT-005",
+      "name": "Mastery curve",
+      "use": "Skill improvement changes outcome",
+      "validation": "Compare novice and experienced behavior, avoid artificial gates"
+    },
+    {
+      "id": "PAT-006",
+      "name": "Progression",
+      "use": "Unlock capabilities or content through achievement",
+      "validation": "Test pacing, prerequisite reachability and rewards once"
+    },
+    {
+      "id": "PAT-007",
+      "name": "Exploration reward",
+      "use": "Discover paths, secrets, story or resources",
+      "validation": "Map optional discovery routes and observe human curiosity"
+    },
+    {
+      "id": "PAT-008",
+      "name": "Resource scarcity",
+      "use": "Constrain planning with limited resources",
+      "validation": "Simulate resource supply and recovery; no mandatory unreachable state"
+    },
+    {
+      "id": "PAT-009",
+      "name": "Synergy",
+      "use": "Abilities or items interact constructively",
+      "validation": "Test combinations, bounded stacking and dominant exploits"
+    },
+    {
+      "id": "PAT-010",
+      "name": "Specialization",
+      "use": "Distinct builds favor different strategies",
+      "validation": "Check viability and meaningful tradeoffs for target difficulty"
+    },
+    {
+      "id": "PAT-011",
+      "name": "Combo",
+      "use": "Chain actions for timing and reward",
+      "validation": "Check legal transitions, timing and feedback"
+    },
+    {
+      "id": "PAT-012",
+      "name": "Asymmetry",
+      "use": "Distinct roles, information or capabilities",
+      "validation": "Test each side's objectives, agency and fairness"
+    },
+    {
+      "id": "PAT-013",
+      "name": "Dynamic difficulty",
+      "use": "Adjust challenge to observed behavior when appropriate",
+      "validation": "Bound changes, test stability, offer appropriate player controls"
+    },
+    {
+      "id": "PAT-014",
+      "name": "Pacing beats",
+      "use": "Alternate intensity and recovery",
+      "validation": "Map tension over time; confirm actual player perception"
+    },
+    {
+      "id": "PAT-015",
+      "name": "Foreshadowing",
+      "use": "Prepare player for upcoming danger or narrative",
+      "validation": "Test readability and comprehension before reveal"
+    },
+    {
+      "id": "PAT-016",
+      "name": "Environmental storytelling",
+      "use": "Communicate through world details",
+      "validation": "Test clue visibility and narrative consistency"
+    },
+    {
+      "id": "PAT-017",
+      "name": "Emergent play",
+      "use": "System interactions create unscripted solutions",
+      "validation": "Test invariant violations and unintended softlocks"
+    },
+    {
+      "id": "PAT-018",
+      "name": "Optional objectives",
+      "use": "Give alternate activities beyond required path",
+      "validation": "Test independence and avoid making optional requirements mandatory"
+    },
+    {
+      "id": "PAT-019",
+      "name": "Checkpoint safety",
+      "use": "Preserve progress without trivializing challenge",
+      "validation": "Test save/recovery, spawn safety and retry time"
+    },
+    {
+      "id": "PAT-020",
+      "name": "Feedback clarity",
+      "use": "Make action and consequence legible",
+      "validation": "Measure timing and accessibility of visual/audio/haptic cues"
+    },
+    {
+      "id": "PAT-021",
+      "name": "Agency",
+      "use": "Let player pursue meaningful plans",
+      "validation": "Test alternative valid routes and decision consequences"
+    },
+    {
+      "id": "PAT-022",
+      "name": "Collection",
+      "use": "Collect distinct meaningful objects",
+      "validation": "Test completion, duplicates, discoverability and retention separately"
+    },
+    {
+      "id": "PAT-023",
+      "name": "Social cooperation",
+      "use": "Roles encourage coordinated actions",
+      "validation": "Test communication, role loss, solo/coop constraints"
+    },
+    {
+      "id": "PAT-024",
+      "name": "Competitive fairness",
+      "use": "Rules and information are consistent",
+      "validation": "Test spawn, equipment, network and scoring symmetry where intended"
+    },
+    {
+      "id": "PAT-025",
+      "name": "Replay variation",
+      "use": "Different sessions expose new decisions",
+      "validation": "Measure diversity, validity and holdout scenarios"
+    },
+    {
+      "id": "PAT-026",
+      "name": "Hidden information",
+      "use": "Keep unknowns meaningful without leakage",
+      "validation": "Test UI/network information boundaries and fair revelation"
+    },
+    {
+      "id": "PAT-027",
+      "name": "Tutorial through play",
+      "use": "Teach by simple actions and feedback",
+      "validation": "Observe first-time players; detect confusion and skipped instructions"
+    },
+    {
+      "id": "PAT-028",
+      "name": "Resource sinks",
+      "use": "Remove excess resources through meaningful costs",
+      "validation": "Simulate long-run accumulation and avoid forced grind"
+    },
+    {
+      "id": "PAT-029",
+      "name": "Recovery loop",
+      "use": "Provide clear re-entry after failure",
+      "validation": "Test reset, retry, checkpoint and state restoration"
+    },
+    {
+      "id": "PAT-030",
+      "name": "Rubber banding",
+      "use": "Adjust competitive pressure where justified",
+      "validation": "Test transparency, player skill impact and perceived fairness"
+    }
+  ]
+}

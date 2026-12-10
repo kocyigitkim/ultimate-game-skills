@@ -1,0 +1,17 @@
+{
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "hypothesis": "",
+      "baseline": "",
+      "variants": [],
+      "metrics": [],
+      "fixedSeeds": [],
+      "heldOutSeeds": [],
+      "constraints": [],
+      "results": [],
+      "decision": "",
+      "status": "NOT_RUN"
+    }
+  ]
+}
